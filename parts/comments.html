@@ -1,0 +1,47 @@
+{# Comments. c.content is HTML the core cleaned; author_url is empty or http(s). Posts normally (no Turbo). #}
+<section id="comments" class="brisk-comments">
+  {% if comments.count %}
+  <h2>{% if comments.count == 1 %}{{ __("1 comment") }}{% else %}{{ __("%s comments", comments.count) }}{% endif %}</h2>
+  <ol>
+    {% for c in comments.list %}
+    <li id="comment-{{ c.id }}" class="brisk-comment" style="margin-inline-start: {{ [c.depth, 4]|min * 1.5 }}rem">
+      <article>
+        <footer class="brisk-comment-meta">
+          {{ c.avatar|safe }}
+          <b>{% if c.author_url %}<a href="{{ c.author_url }}" rel="ugc external nofollow">{{ c.author }}</a>{% else %}{{ c.author }}{% endif %}</b>
+          <a href="#comment-{{ c.id }}"><time datetime="{{ c.date_iso }}">{{ c.date }}</time></a>
+          {% if c.pending %}<em>{{ __("Your comment is awaiting moderation.") }}</em>{% endif %}
+        </footer>
+        <div class="brisk-content" style="display:block;font-size:var(--text-base)">{{ c.content|safe }}</div>
+        {% if comments.open and c.depth < comments.max_depth - 1 %}<a class="inline-flex items-center min-h-11 text-sm font-semibold" href="?replytocom={{ c.id }}#respond" data-turbo="false">{{ __("Reply") }}<span class="brisk-sr"> {{ __("to %s", c.author) }}</span></a>{% endif %}
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  {% if comments.open %}
+  <div id="respond" class="mt-10">
+    <h2>{% if comments.reply_to %}{{ __("Reply to %s", comments.reply_to) }} <small class="text-base font-normal"><a href="{{ post.url }}#respond">{{ __("Cancel reply") }}</a></small>{% else %}{{ __("Leave a comment") }}{% endif %}</h2>
+    {% if comments.must_log_in %}
+      <p><a href="{{ comments.login_url }}" data-turbo="false">{{ __("Sign in to comment") }}</a></p>
+    {% else %}
+    <form action="{{ comments.action }}" method="post" class="brisk-comment-form" data-turbo="false">
+      {% if comments.user_name %}
+        <p class="brisk-meta">{{ __("Signed in as %s.", comments.user_name) }} <a href="{{ comments.logout_url }}" data-turbo="false">{{ __("Sign out") }}</a></p>
+      {% else %}
+        <p class="brisk-meta">{{ __("Your email address will not be published.") }}{% if comments.require_name_email %} {{ __("Name and email are required.") }}{% endif %}</p>
+        <p><label class="brisk-label" for="author">{{ __("Name") }}{% if comments.require_name_email %} {{ __("(required)") }}{% endif %}</label><input class="brisk-input" id="author" name="author" type="text" maxlength="245" autocomplete="name"{% if comments.require_name_email %} required{% endif %}></p>
+        <p><label class="brisk-label" for="email">{{ __("Email") }}{% if comments.require_name_email %} {{ __("(required)") }}{% endif %}</label><input class="brisk-input" id="email" name="email" type="email" maxlength="100" autocomplete="email"{% if comments.require_name_email %} required{% endif %}></p>
+        <p><label class="brisk-label" for="url">{{ __("Website") }}</label><input class="brisk-input" id="url" name="url" type="url" maxlength="200" autocomplete="url"></p>
+      {% endif %}
+      {{ comments.form_extra|safe }}
+      <p><label class="brisk-label" for="comment">{{ __("Comment") }} {{ __("(required)") }}</label><textarea class="brisk-input" id="comment" name="comment" rows="6" maxlength="65525" required></textarea></p>
+      <p><button type="submit" class="brisk-btn brisk-btn-primary">{{ __("Post comment") }}</button>
+        <input type="hidden" name="comment_post_ID" value="{{ post.id }}"><input type="hidden" name="comment_parent" id="comment_parent" value="{{ comments.reply_to_id }}"></p>
+    </form>
+    {% endif %}
+  </div>
+  {% elif comments.count %}
+  <p class="brisk-meta">{{ __("Comments are closed.") }}</p>
+  {% endif %}
+</section>

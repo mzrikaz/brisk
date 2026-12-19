@@ -1,0 +1,38 @@
+{# Brisk copy of RP Shop's cart (templates/cart/cart.html). Same fields: _wpnonce, qty_<id>, rps_action, rps_remove.
+   The cart drawer's frame (id brisk-cart) is NOT here: shortcode output goes through the content filters, which
+   split a custom element apart. templates/singular.html wraps the Cart page's content in it instead.
+   Links leave the frame (data-turbo-frame="_top"); checkout always loads in full (data-turbo="false"). #}
+{% if mode == "buy_now" %}
+<div class="rps-wrap brisk-cart"><div class="rps-notice rps-empty-state"><p>{{ __("Choose your quantity and place your order on the checkout page.") }}</p><a class="rps-button" href="{{ checkout_url }}" data-turbo="false">{{ __("Go to checkout") }}</a></div></div>
+{% else %}
+<div class="rps-wrap rps-cart brisk-cart"{% if subtotal_amount is defined %} data-brisk-subtotal="{{ subtotal_amount }}" data-brisk-subtotal-text="{{ subtotal or "" }}" data-brisk-decimals="{{ currency_decimals if currency_decimals is defined else 2 }}"{% endif %}{% if item_count is defined %} data-brisk-items="{{ item_count }}"{% endif %}>
+{% if notice %}<div class="rps-notice rps-notice-{{ notice.kind }}" role="{% if notice.kind == "error" %}alert{% else %}status{% endif %}">{{ __(notice.text) }}</div>{% endif %}
+{% if not lines %}
+<div class="rps-notice rps-empty-state rps-cart-empty"><p>{{ __("Your cart is currently empty.") }}</p><a class="rps-button" href="{{ shop_url }}" data-turbo-frame="_top">{{ __("Return to shop") }}</a></div>
+{% else %}
+<div class="brisk-freeship" data-brisk-freeship hidden><p></p><div class="brisk-meter" aria-hidden="true"><span></span></div></div>
+<form class="rps-cart-form" method="post" action="{{ action }}" data-turbo="true">
+{# The first submit button is the form's default: Enter in a quantity box updates, it never removes a line. #}
+<button type="submit" name="rps_action" value="update" class="rps-visually-hidden" tabindex="-1" aria-hidden="true">{{ __("Update cart") }}</button><input type="hidden" name="_wpnonce" value="{{ nonce }}">
+<ul class="rps-cart-lines">
+{% for l in lines %}
+<li class="rps-cart-line">
+<a class="rps-cart-thumb" href="{{ l.url }}" tabindex="-1" aria-hidden="true" data-turbo-frame="_top">{% if l.thumb %}<img src="{{ l.thumb }}" alt="" width="64" height="64" loading="lazy" decoding="async">{% endif %}</a>
+<div class="rps-cart-info"><a class="rps-cart-name" href="{{ l.url }}" data-turbo-frame="_top">{{ l.title }}</a><span class="rps-cart-unit">{{ l.unit }}</span></div>
+{% if l.in_stock %}<p class="rps-cart-qty"><label for="rps-cart-qty-{{ l.id }}">{{ __("Quantity") }}<span class="rps-visually-hidden">, {{ l.title }}</span></label><input id="rps-cart-qty-{{ l.id }}" name="qty_{{ l.id }}" type="number" inputmode="numeric" min="0" max="{{ l.max }}" step="1" value="{{ l.qty }}" data-brisk-qty></p>
+{% else %}<p class="rps-cart-qty rps-cart-out">{{ __("Out of stock") }}</p>{% endif %}
+<span class="rps-cart-sub">{{ l.sub }}</span>
+<button type="submit" class="rps-link-button rps-cart-remove" name="rps_remove" value="{{ l.id }}">{{ __("Remove") }}<span class="rps-visually-hidden"> {{ l.title }}</span></button>
+</li>
+{% endfor %}
+</ul>
+<p class="rps-cart-actions"><button type="submit" class="rps-button rps-button-small rps-button-secondary" name="rps_action" value="update">{{ __("Update cart") }}</button></p>
+</form>
+<section class="rps-cart-totals" aria-labelledby="rps-cart-totals-title"><h2 id="rps-cart-totals-title">{{ __("Cart totals") }}</h2>
+<p class="rps-cart-subtotal"><span>{{ __("Subtotal") }}</span> <strong>{{ subtotal }}</strong></p>
+<p class="rps-help">{{ __("Shipping, taxes and coupons are worked out at checkout.") }}</p>
+{% if can_checkout %}<a class="rps-button brisk-checkout-btn" href="{{ checkout_url }}" data-turbo="false">{{ __("Proceed to checkout") }}</a>{% else %}<p class="rps-help">{{ __("Remove the out of stock products to continue.") }}</p>{% endif %}
+</section>
+{% endif %}
+</div>
+{% endif %}

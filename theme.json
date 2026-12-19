@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "settings": {
+    "layout": { "contentSize": "704px", "wideSize": "1536px" },
+    "color": {
+      "palette": [
+        { "slug": "accent", "name": "Accent", "color": "#3f4a2b" },
+        { "slug": "ink", "name": "Text", "color": "#1e1c19" },
+        { "slug": "muted", "name": "Muted text", "color": "#5f594f" },
+        { "slug": "canvas", "name": "Background", "color": "#f5f1ea" },
+        { "slug": "surface", "name": "Surface", "color": "#fbf9f5" },
+        { "slug": "sunken", "name": "Soft background", "color": "#ebe5da" }
+      ]
+    }
+  }
+}

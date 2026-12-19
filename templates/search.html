@@ -1,0 +1,18 @@
+{% extends "parts/base.html" %}
+{% block main %}
+<div class="brisk-wrap">
+  <header class="brisk-page-head">
+    <h1>{% if search_query %}{{ __("Results for “%s”", search_query) }}{% else %}{{ __("Search") }}{% endif %}</h1>
+    {% if search_query %}<p role="status">{% if found == 1 %}{{ __("1 result") }}{% else %}{{ __("%s results", found or 0) }}{% endif %}</p>{% endif %}
+    <form class="brisk-search-form mt-6 max-w-xl" style="padding:0" role="search" method="get" action="{{ site.home }}" data-turbo="true">
+      <label for="brisk-s" class="brisk-sr">{{ __("Search") }}</label>
+      <input id="brisk-s" class="brisk-input" type="search" name="s" value="{{ search_query }}" maxlength="100">
+      <button type="submit" class="brisk-btn brisk-btn-primary">{{ __("Search") }}</button>
+    </form>
+    {% if options.shop_page and options.shop_page.url and search_query %}
+    <p class="mt-4"><a href="{{ options.shop_page.url }}{{ "&" if "?" in options.shop_page.url else "?" }}q={{ search_query|urlencode }}" class="font-semibold">{{ __("Search products for “%s”", search_query) }}</a></p>
+    {% endif %}
+  </header>
+  {% include "parts/post-list.html" %}
+</div>
+{% endblock %}

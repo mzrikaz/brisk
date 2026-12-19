@@ -1,0 +1,6 @@
+{% import "parts/links.html" as links %}
+{% if options.announce_show and options.announce_text %}
+<div class="brisk-announce" role="region" aria-label="{{ __("Announcement") }}">
+  <p>{{ options.announce_text }}{% if options.announce_link and options.announce_link.url %} {{ links.a(options.announce_link) }}{% endif %}</p>
+</div>
+{% endif %}

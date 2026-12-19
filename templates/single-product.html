@@ -1,0 +1,136 @@
+{% extends "parts/base.html" %}
+{% import "parts/icons.html" as icons %}
+{# Brisk product page (replaces RP Shop's templates/single-product.html; same form fields and data-rps-* hooks).
+   Layout: stacked gallery (swipe row on phones) | sticky buy column with Details / Shipping / Returns panels.
+   The buy form has id="brisk-buy" so the phone sticky bar's button can submit it. The first image keeps
+   data-rps-main-image so RP Shop's variations.js can swap in an option's photo. #}
+{% block main %}
+{%- set buyable = post.data and post.data.price and post.data.in_stock and not post.data.variable -%}
+{%- set has_options = post.data and post.data.variable and shop and shop.options -%}
+{%- set cart_mode = shop and shop.buy_mode == "cart" -%}
+{%- set gsizes = "(min-width: 64rem) 55vw, 100vw" -%}
+<div class="brisk-wrap">
+  <nav class="brisk-crumbs brisk-product-crumbs" aria-label="{{ __("Breadcrumb") }}">
+    <ol>
+      <li><a href="{{ site.home }}">{{ __("Home") }}</a></li>
+      {% if options.shop_page and options.shop_page.url %}<li><a href="{{ options.shop_page.url }}">{{ options.shop_page.title or __("Shop") }}</a></li>{% endif %}
+      <li><span aria-current="page">{{ post.title|striptags }}</span></li>
+    </ol>
+  </nav>
+{% if post.password_required %}
+<article class="rps-product-page rps-product-locked brisk-product">
+  <h1 class="rps-product-title">{{ post.title|safe }}</h1>
+  {% include "plugins/rp-shop/templates/parts/protected-form.html" %}
+</article>
+{% else %}
+<article class="rps-product-page brisk-product">
+  <div class="brisk-product-top">
+  <div class="rps-product-media brisk-gallery">
+    {% if shop and shop.gallery %}
+    <ul class="brisk-gallery-list" aria-label="{{ __("Product images") }}" tabindex="0">
+      {% for g in shop.gallery %}
+      <li class="brisk-gallery-item"><img{% if loop.first %} class="rps-gallery-main" data-rps-main-image{% endif %} src="{{ g.url }}"{% if g.srcset %} srcset="{{ g.srcset }}" sizes="{{ gsizes }}"{% endif %} alt="{{ g.alt or post.title|striptags }}"{% if g.width %} width="{{ g.width }}" height="{{ g.height }}"{% endif %}{% if loop.first %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}></li>
+      {% endfor %}
+    </ul>
+    <p class="brisk-gallery-count" aria-hidden="true">{{ __("%s images", shop.gallery|length) }}</p>
+    {% elif post.featured_image %}
+    <div class="brisk-gallery-item"><img data-rps-main-image src="{{ post.featured_image.large or post.featured_image.url }}"{% if post.featured_image.srcset %} srcset="{{ post.featured_image.srcset }}" sizes="{{ gsizes }}"{% endif %} alt="{{ post.featured_image.alt or post.title|striptags }}" width="{{ post.featured_image.width }}" height="{{ post.featured_image.height }}" fetchpriority="high"></div>
+    {% else %}
+    <div class="brisk-gallery-item brisk-no-image" aria-hidden="true">{{ icons.icon("bag", 48) }}</div>
+    {% endif %}
+  </div>
+  <div class="rps-product-summary brisk-summary">
+    <div class="brisk-summary-inner">
+    <h1 class="rps-product-title">{{ post.title|safe }}</h1>
+    {% if post.data and (post.data.price or post.data.variable) %}
+    <p class="rps-product-price" data-rps-price{% if post.data.variable %} data-rps-from="{% if post.data.price_from %}{{ __("From %s", post.data.price) }}{% else %}{{ post.data.price }}{% endif %}"{% endif %}>{% if shop and shop.options and shop.options.selected %}{% if shop.options.selected.regular %}<ins><span class="rps-visually-hidden">{{ __("Now") }} </span>{{ shop.options.selected.price }}</ins> <del><span class="rps-visually-hidden">{{ __("Was") }} </span>{{ shop.options.selected.regular }}</del>{% else %}{{ shop.options.selected.price }}{% endif %}{% elif post.data.price_from %}{{ __("From %s", post.data.price) }}{% elif post.data.regular_price %}<ins><span class="rps-visually-hidden">{{ __("Now") }} </span>{{ post.data.price }}</ins> <del><span class="rps-visually-hidden">{{ __("Was") }} </span>{{ post.data.regular_price }}</del>{% else %}{{ post.data.price }}{% endif %}</p>
+    {% endif %}
+    {% if shop and shop.reviews and shop.reviews.count %}
+    <p class="rps-product-rating">
+      {% set stars_percent = shop.reviews.percent %}{% set stars_label = __("Rated %s out of 5", shop.reviews.average) %}
+      {% include "plugins/rp-shop/templates/parts/stars.html" %}
+      <a href="#rps-reviews">{% if shop.reviews.count == 1 %}{{ __("1 review") }}{% else %}{{ __("%s reviews", shop.reviews.count) }}{% endif %}</a>
+    </p>
+    {% endif %}
+    {% include "plugins/rp-shop/templates/parts/cart-notice.html" %}
+    {# Short description; skipped when it is only the start of the description (the core's automatic excerpt). #}
+    {% set short_text = (post.excerpt or "")|striptags|trim %}
+    {% if short_text and not (short_text[:40] in (post.content or "")|striptags) %}<div class="rps-product-short">{{ post.excerpt|safe }}</div>{% endif %}
+    {% if has_options %}
+      {% include "plugins/rp-shop/templates/parts/product-options.html" %}
+    {% elif post.data and post.data.variable %}
+      <p class="rps-stock-out">{{ __("Sold out") }}</p>
+    {% elif post.data and post.data.price %}
+      {% if post.data.in_stock %}
+      {% if cart_mode %}
+      <form class="rps-buy brisk-buy" id="brisk-buy" method="post" action="{{ shop.cart_action }}">
+        <input type="hidden" name="rps_action" value="add"><input type="hidden" name="product_id" value="{{ post.data.product_id }}"><input type="hidden" name="rps_back" value="{{ shop.back }}">
+      {% else %}
+      <form class="rps-buy brisk-buy" id="brisk-buy" method="get" action="{{ post.data.checkout_url }}" data-turbo="false">
+        <input type="hidden" name="add-to-cart" value="{{ post.data.product_id }}">
+      {% endif %}
+        {% if post.data.max_qty > 1 %}
+        <div class="brisk-qty">
+          <label for="rps-buy-qty" class="brisk-sr">{{ __("Quantity") }}</label>
+          <div class="brisk-stepper" data-brisk-stepper>
+            <button type="button" class="brisk-step" data-brisk-step="-1" aria-label="{{ __("One less") }}" aria-controls="rps-buy-qty">{{ icons.icon("minus", 16) }}</button>
+            <input id="rps-buy-qty" name="quantity" type="number" inputmode="numeric" min="1" max="{{ [post.data.max_qty, 99]|min }}" step="1" value="1">
+            <button type="button" class="brisk-step" data-brisk-step="1" aria-label="{{ __("One more") }}" aria-controls="rps-buy-qty">{{ icons.icon("plus", 16) }}</button>
+          </div>
+        </div>
+        {% else %}<input type="hidden" name="quantity" value="1">{% endif %}
+        <button type="submit" class="rps-button brisk-buy-btn" data-brisk-buy-main>{% if cart_mode %}{{ __("Add to cart") }}{% else %}{{ __("Buy now") }}{% endif %}<span class="brisk-buy-price" aria-hidden="true">· {{ post.data.price }}</span></button>
+      </form>
+      {% else %}
+      <p class="rps-stock-out brisk-soldout">{{ __("Sold out") }}</p>
+      {% endif %}
+    {% endif %}
+    {% if options.trust_badges %}
+    <ul class="brisk-trust">
+      {% for b in options.trust_badges %}{% if b.text %}<li>{{ icons.icon(b.icon or "truck", 18) }}<span>{{ b.text }}</span></li>{% endif %}{% endfor %}
+    </ul>
+    {% endif %}
+    <div class="brisk-panels">
+      {% if post.content %}
+      <details class="brisk-panel" open>
+        <summary>{{ __("Details") }}{{ icons.icon("plus", 18, "brisk-panel-icon") }}</summary>
+        <div class="rps-product-description entry-content brisk-panel-body">{{ post.content|safe }}{% if post.data and post.data.sku %}<p class="rps-product-sku">{{ __("SKU:") }} {{ post.data.sku }}</p>{% endif %}</div>
+      </details>
+      {% elif post.data and post.data.sku %}<p class="rps-product-sku">{{ __("SKU:") }} {{ post.data.sku }}</p>{% endif %}
+      {% if options.shipping_info %}
+      <details class="brisk-panel">
+        <summary>{{ __("Shipping") }}{{ icons.icon("plus", 18, "brisk-panel-icon") }}</summary>
+        <div class="brisk-panel-body"><p>{{ options.shipping_info }}</p></div>
+      </details>
+      {% endif %}
+      {% if options.returns_info %}
+      <details class="brisk-panel">
+        <summary>{{ __("Returns") }}{{ icons.icon("plus", 18, "brisk-panel-icon") }}</summary>
+        <div class="brisk-panel-body"><p>{{ options.returns_info }}</p></div>
+      </details>
+      {% endif %}
+    </div>
+    </div>
+  </div>
+  </div>
+  {% if shop and shop.reviews %}{% include "plugins/rp-shop/templates/parts/reviews.html" %}{% endif %}
+  {% if shop and shop.related and (options.related_products is not defined or options.related_products) %}
+  <section class="rps-related brisk-related" aria-labelledby="rps-related-title">
+    <h2 id="rps-related-title">{{ __("You may also like") }}</h2>
+    <ul class="rps-grid brisk-grid" style="--rps-cols: 4">
+      {% set card_h = 3 %}
+      {% for p in shop.related %}{% include "plugins/rp-shop/templates/parts/product-card.html" %}{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</article>
+{% if (buyable or has_options) and (options.sticky_buy is not defined or options.sticky_buy) %}
+<div class="brisk-sticky-buy" data-brisk-sticky-buy>
+  <div class="brisk-sticky-info"><p class="brisk-sticky-title">{{ post.title|striptags }}</p><p class="brisk-sticky-price">{% if post.data.price_from %}{{ __("From %s", post.data.price) }}{% else %}{{ post.data.price }}{% endif %}</p></div>
+  {% if has_options %}<a href="#brisk-buy" class="brisk-btn brisk-btn-primary" data-turbo="false">{{ __("Choose options") }}</a>
+  {% else %}<button type="submit" form="brisk-buy" class="brisk-btn brisk-btn-primary">{% if cart_mode %}{{ __("Add to cart") }}{% else %}{{ __("Buy now") }}{% endif %}</button>{% endif %}
+</div>
+{% endif %}
+{% endif %}
+</div>
+{% endblock %}

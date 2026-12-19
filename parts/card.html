@@ -1,0 +1,9 @@
+{# One post in a list. p = post (no full content). #}
+<article class="brisk-post-card">
+  {% if p.featured_image %}
+  <img src="{{ p.featured_image.medium_large or p.featured_image.large or p.featured_image.url }}"{% if p.featured_image.srcset %} srcset="{{ p.featured_image.srcset }}" sizes="(min-width: 80rem) 400px, (min-width: 45rem) 50vw, 100vw"{% endif %} alt="" width="{{ p.featured_image.width }}" height="{{ p.featured_image.height }}" loading="lazy" decoding="async">
+  {% endif %}
+  <h2><a href="{{ p.url }}">{{ p.title|safe }}</a></h2>
+  {% if p.type == "post" %}<p class="brisk-meta"><time datetime="{{ p.date_iso }}">{{ p.date }}</time></p>{% endif %}
+  {% if p.excerpt %}<p>{{ p.excerpt|striptags|truncate(160) }}</p>{% endif %}
+</article>

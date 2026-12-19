@@ -1,0 +1,17 @@
+{% import "parts/links.html" as links %}
+{#- Distraction-free checkout footer: copyright, policy links, payment labels. -#}
+<footer class="brisk-focus-footer">
+  <div class="brisk-wrap brisk-focus-footer-row">
+    <p>{% if options.footer_copyright %}{{ options.footer_copyright }}{% else %}© {{ year }} {{ site.name }}{% endif %}</p>
+    {% if options.checkout_links %}
+    <nav aria-label="{{ __("Policies") }}"><ul>
+      {% for l in options.checkout_links %}{% if l.link and l.link.url %}<li>{{ links.a(l.link) }}</li>{% endif %}{% endfor %}
+    </ul></nav>
+    {% endif %}
+    {% if options.payment_methods %}
+    <ul class="brisk-pay" aria-label="{{ __("Payment methods we accept") }}">
+      {% for m in options.payment_methods %}{% if m.name %}<li>{{ m.name }}</li>{% endif %}{% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</footer>

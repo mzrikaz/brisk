@@ -1,0 +1,99 @@
+/* Designed sections for the block patterns in patterns/ (and pages built from them). Each is a core group with a
+   className; every heading, text, image and button inside stays its own editable block. Editorial look:
+   big serif headlines, small-caps labels, images edge to edge, hairlines between sections. */
+@layer components {
+  /* Front page built from sections: even rhythm, no title. */
+  .brisk-landing > * + * { margin-block-start: 0; }
+  .brisk-landing > .wp-block-group + .wp-block-group { margin-block-start: clamp(4rem, 10vw, 8rem); }
+
+  /* Hero: text and a large image side by side, full width. */
+  .brisk-hero { padding: 0; container-type: inline-size; }
+  .brisk-hero > .wp-block-columns, .brisk-hero > .wp-block-columns.are-vertically-aligned-center { gap: 0; align-items: stretch; }
+  .brisk-hero > .wp-block-columns > .wp-block-column:last-child { align-self: stretch; }
+  .brisk-hero .wp-block-column { display: flex; flex-direction: column; justify-content: center; }
+  /* Text starts where the header's frame starts, at every width. */
+  .brisk-hero .wp-block-column:first-child { padding-block: clamp(2.5rem, 7vw, 6rem); padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100cqw - var(--b-frame)) / 2)) clamp(1.25rem, 5vw, 5rem); }
+  .brisk-hero .wp-block-column:last-child { min-height: 22rem; }
+  @media (min-width: 48rem) { .brisk-hero > .wp-block-columns > .wp-block-column:first-child { flex: 0 0 44%; } }
+  .brisk-hero h1, .brisk-hero h2 { margin: 0; font-size: var(--text-display); line-height: 1.04; letter-spacing: -0.02em; }
+  .brisk-hero p:not(.brisk-eyebrow) { font-size: var(--text-xl); color: var(--color-muted); max-width: 30ch; }
+  .brisk-hero .wp-block-image { height: 100%; margin: 0; }
+  .brisk-hero .wp-block-image img { width: 100%; height: 100%; min-height: 22rem; max-height: 46rem; object-fit: cover; object-position: 60% center; border-radius: 0; }
+  .brisk-hero .wp-block-buttons { margin-top: 2rem !important; }
+  .brisk-hero > .wp-block-columns > .wp-block-column > * + * { margin-top: 1.25rem; }
+
+  /* Section heading row: serif heading left, quiet link right, hairline below. */
+  .brisk-section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; margin-bottom: 2rem !important; padding-bottom: 1rem; border-bottom: 1px solid var(--color-line); }
+  .brisk-section-head h2 { margin: 0; font-size: var(--text-3xl); }
+  .brisk-section-head p { margin: 0 !important; font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.04em; }
+  .brisk-section-head p a { text-decoration: underline; text-underline-offset: 0.35em; text-decoration-color: color-mix(in oklab, currentColor 35%, transparent); }
+  .brisk-section-head p a:hover { text-decoration-color: currentColor; }
+
+  /* Tiles (categories or favourites): tall images, caption underneath. Whole tile is the link. */
+  .brisk-tiles .wp-block-columns { gap: 2rem 1.25rem; }
+  .brisk-tiles .wp-block-column { position: relative; flex-basis: 100%; }
+  @media (min-width: 40rem) { .brisk-tiles .wp-block-columns > .wp-block-column { flex: 1 1 0; min-width: 0; } }
+  .brisk-tiles .wp-block-image { margin: 0 0 1rem; overflow: hidden; border-radius: var(--radius-card); background: var(--color-sunken); }
+  .brisk-tiles .wp-block-image img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0; transition: transform 700ms var(--ease-out-brisk); }
+  .brisk-tiles .wp-block-column:hover img { transform: scale(1.03); }
+  .brisk-tiles .wp-block-column > :is(h3, p) { margin: 0; font-family: var(--b-font-head); font-size: var(--text-2xl); font-weight: 500; }
+  .brisk-tiles .wp-block-column > :is(h3, p) a, .brisk-section-head p a { color: var(--color-ink); }
+  .brisk-tiles .wp-block-column > :is(h3, p) a { text-decoration: none; }
+  .brisk-tiles .wp-block-column > :is(h3, p) a::after { content: ""; position: absolute; inset: 0; }
+  .brisk-tiles .wp-block-column:hover > :is(h3, p) a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+  /* Featured products: hand-picked cards (image, name, line). */
+  .brisk-featured .wp-block-columns { gap: 2.5rem 1.25rem; }
+  .brisk-featured .wp-block-column { position: relative; flex-basis: calc(50% - 0.625rem); }
+  @media (min-width: 64rem) { .brisk-featured .wp-block-column { flex-basis: 0; } }
+  .brisk-featured .wp-block-image { margin: 0 0 0.875rem; overflow: hidden; border-radius: var(--radius-card); background: var(--color-sunken); }
+  .brisk-featured .wp-block-image img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0; transition: transform 700ms var(--ease-out-brisk); }
+  .brisk-featured .wp-block-column:hover img { transform: scale(1.03); }
+  .brisk-featured h3 { margin: 0 !important; font-family: var(--b-font-body); font-size: var(--text-base); font-weight: 500; letter-spacing: 0; }
+  .brisk-featured h3 a { text-decoration: none; }
+  .brisk-featured h3 a::after { content: ""; position: absolute; inset: 0; }
+  .brisk-featured .wp-block-column:hover h3 a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .brisk-featured .wp-block-column > p { margin-top: 0.25rem !important; font-size: var(--text-sm); color: var(--color-muted); }
+
+  /* Benefits row: short promises with an icon drawn by CSS from the class. */
+  .brisk-benefits { padding-block: clamp(2rem, 5vw, 3rem); border-block: 1px solid var(--color-line); }
+  .brisk-benefits .wp-block-columns { gap: 2rem; }
+  .brisk-benefits .wp-block-column { flex-basis: calc(50% - 1rem); padding-inline-start: 2.25rem; position: relative; }
+  @media (min-width: 64rem) { .brisk-benefits .wp-block-column { flex-basis: 0; } }
+  .brisk-benefits .wp-block-column::before { content: ""; position: absolute; inset-inline-start: 0; top: 0.125rem; width: 1.375rem; height: 1.375rem; background: var(--color-ink); -webkit-mask: var(--brisk-icon, var(--brisk-icon-check)) center / contain no-repeat; mask: var(--brisk-icon, var(--brisk-icon-check)) center / contain no-repeat; }
+  .brisk-benefits :is(h2, h3) { margin: 0 !important; font-family: var(--b-font-body); font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+  .brisk-benefits p { margin: 0.375rem 0 0 !important; font-size: var(--text-sm); color: var(--color-muted); }
+  .is-icon-truck { --brisk-icon: var(--brisk-icon-truck); }
+  .is-icon-return { --brisk-icon: var(--brisk-icon-return); }
+  .is-icon-shield { --brisk-icon: var(--brisk-icon-shield); }
+  .is-icon-chat { --brisk-icon: var(--brisk-icon-chat); }
+
+  /* Image with text (story): large image, generous text column. */
+  .brisk-split .wp-block-media-text { gap: clamp(2rem, 6vw, 6rem); }
+  .brisk-split .wp-block-media-text__media img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-card); }
+  .brisk-split h2 { font-size: var(--text-4xl); }
+  .brisk-split p:not(.brisk-eyebrow) { color: var(--color-muted); font-size: var(--text-lg); max-width: 46ch; }
+  .brisk-split .wp-block-media-text__content > * + * { margin-top: 1.25rem; }
+
+  /* FAQ: heading beside the questions on wide screens. */
+  .brisk-faq .wp-block-columns { gap: 2rem 5rem; }
+  .brisk-faq h2 { font-size: var(--text-3xl); margin: 0; }
+  .brisk-faq .wp-block-column:first-child p { color: var(--color-muted); }
+  .brisk-faq .wp-block-details { border-top: 0; }
+  .brisk-faq .wp-block-details:first-child { border-top: 1px solid var(--color-line); }
+
+  /* Sign-up call to action: the button links where the owner chooses (a theme stores no emails). */
+  .brisk-newsletter { padding: clamp(3rem, 7vw, 5rem) clamp(1.25rem, 5vw, 4rem); background: var(--color-sunken); text-align: center; }
+  .brisk-newsletter h2 { font-size: var(--text-4xl); margin: 0; }
+  .brisk-newsletter p { margin-inline: auto !important; max-width: 46ch; color: var(--color-muted); }
+  .brisk-newsletter .wp-block-buttons { justify-content: center; margin-top: 1.75rem !important; }
+}
+
+/* Icon masks (Lucide, ISC): stroke 2, drawn as SVG data so CSS can colour them. */
+:root {
+  --brisk-icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  --brisk-icon-truck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2'/%3E%3Cpath d='M15 18H9'/%3E%3Cpath d='M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14'/%3E%3Ccircle cx='17' cy='18' r='2'/%3E%3Ccircle cx='7' cy='18' r='2'/%3E%3C/svg%3E");
+  --brisk-icon-return: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8'/%3E%3Cpath d='M3 3v5h5'/%3E%3C/svg%3E");
+  --brisk-icon-shield: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E");
+  --brisk-icon-chat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.9 20A9 9 0 1 0 4 16.1L2 22Z'/%3E%3C/svg%3E");
+}

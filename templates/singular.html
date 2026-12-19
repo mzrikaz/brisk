@@ -1,0 +1,56 @@
+{% extends "parts/base.html" %}
+{% block main %}
+{% if post.password_required %}
+<div class="brisk-narrow brisk-section">
+  <h1 class="text-4xl">{{ post.title|safe }}</h1>
+  <form action="{{ post.password_action }}" method="post" class="mt-6 grid gap-3 max-w-sm" data-turbo="false">
+    <p>{{ __("This content is password protected. Enter the password to view it.") }}</p>
+    <p><label for="brisk-pw" class="brisk-label">{{ __("Password") }}</label><input id="brisk-pw" name="post_password" type="password" class="brisk-input" autocomplete="current-password"></p>
+    <p><button class="brisk-btn brisk-btn-primary">{{ __("Enter") }}</button></p>
+  </form>
+</div>
+{% elif post.type == "page" and is.front_page %}
+{# Front page: the page's blocks are the design (hero, tiles, products...). No visible title. #}
+{% if "<h1" not in post.content %}<h1 class="brisk-sr">{{ post.title|safe if post.title else site.name }}</h1>{% endif %}
+<div class="entry-content brisk-content brisk-landing">{{ post.content|safe }}</div>
+{% elif shop_page %}
+{# RP Shop pages (cart, checkout, account): wide column for the plugin's layout. #}
+<div class="brisk-wrap brisk-page-{{ shop_page }}">
+  <header class="brisk-page-head"><h1>{{ post.title|safe }}</h1></header>
+  {# Cart page: its content is the cart drawer's source. The frame lives here, in template HTML, because content
+     filters would split it apart inside the shortcode output. #}
+  <div class="entry-content brisk-shop-content">{% if shop_page == "cart" %}<turbo-frame id="brisk-cart" data-brisk-own>{{ post.content|safe }}</turbo-frame>{% else %}{{ post.content|safe }}{% endif %}</div>
+</div>
+{% elif post.type == "page" %}
+<article>
+  <header class="brisk-narrow brisk-page-head"><h1>{{ post.title|safe }}</h1></header>
+  {% if post.featured_image %}
+  <figure class="brisk-wrap mb-10"><img src="{{ post.featured_image.large or post.featured_image.url }}"{% if post.featured_image.srcset %} srcset="{{ post.featured_image.srcset }}" sizes="(min-width: 80rem) 1280px, 100vw"{% endif %} alt="{{ post.featured_image.alt }}" width="{{ post.featured_image.width }}" height="{{ post.featured_image.height }}" fetchpriority="high" class="w-full rounded-[var(--radius-card)] aspect-[21/9] object-cover"></figure>
+  {% endif %}
+  <div class="entry-content brisk-content">{{ post.content|safe }}</div>
+  {% if comments %}<div class="brisk-narrow">{% include "parts/comments.html" %}</div>{% endif %}
+</article>
+{% else %}
+<article>
+  <header class="brisk-narrow brisk-page-head">
+    {% if post.categories %}<p class="brisk-eyebrow mb-3">{% for c in post.categories %}<a href="{{ c.url }}" class="no-underline hover:text-ink">{{ c.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    <h1>{{ post.title|safe }}</h1>
+    <p class="brisk-meta">{{ post.author.name }} · <time datetime="{{ post.date_iso }}">{{ post.date }}</time></p>
+  </header>
+  {% if post.featured_image %}
+  <figure class="brisk-wrap mb-10 max-w-5xl"><img src="{{ post.featured_image.large or post.featured_image.url }}"{% if post.featured_image.srcset %} srcset="{{ post.featured_image.srcset }}" sizes="(min-width: 64rem) 1024px, 100vw"{% endif %} alt="{{ post.featured_image.alt }}" width="{{ post.featured_image.width }}" height="{{ post.featured_image.height }}" fetchpriority="high" class="w-full rounded-[var(--radius-card)]"></figure>
+  {% endif %}
+  <div class="entry-content brisk-content">{{ post.content|safe }}</div>
+  <div class="brisk-narrow">
+    {% if post.tags %}<p class="mt-12 flex flex-wrap gap-2 text-sm">{% for t in post.tags %}<a href="{{ t.url }}" class="inline-flex items-center min-h-11 px-4 rounded-full border border-line no-underline hover:border-ink">{{ t.name }}</a>{% endfor %}</p>{% endif %}
+    {% if post_nav and (post_nav.prev or post_nav.next) %}
+    <nav class="mt-14 grid sm:grid-cols-2 gap-6 border-t border-line pt-8" aria-label="{{ __("More posts") }}">
+      <div>{% if post_nav.prev %}<p class="brisk-meta">{{ __("Previous") }}</p><a href="{{ post_nav.prev.url }}" class="font-display text-lg font-semibold no-underline hover:underline">{{ post_nav.prev.title|safe }}</a>{% endif %}</div>
+      <div class="sm:text-end">{% if post_nav.next %}<p class="brisk-meta">{{ __("Next") }}</p><a href="{{ post_nav.next.url }}" class="font-display text-lg font-semibold no-underline hover:underline">{{ post_nav.next.title|safe }}</a>{% endif %}</div>
+    </nav>
+    {% endif %}
+    {% if comments %}{% include "parts/comments.html" %}{% endif %}
+  </div>
+</article>
+{% endif %}
+{% endblock %}

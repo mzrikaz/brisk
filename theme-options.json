@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "id": "brand",
+      "title": "Brand",
+      "description": "Colours, fonts and corners. The logo is set in Settings > General > Site logo.",
+      "fields": [
+        { "id": "accent", "type": "color", "label": "Accent colour", "help": "Buttons, links, prices on sale and highlights. Pick a darker shade: white text sits on it.", "default": "#3f4a2b" },
+        { "id": "accent_dark", "type": "color", "label": "Accent colour in dark mode", "help": "A lighter shade of the same colour reads better on dark backgrounds.", "default": "#b8c596" },
+        { "id": "color_scheme", "type": "select", "label": "Colour scheme", "options": { "light": "Light", "dark": "Dark", "auto": "Follow the visitor's device" }, "default": "light" },
+        { "id": "font_pair", "type": "select", "label": "Fonts", "help": "Headings and text. All fonts are stored on your site: no outside requests.", "options": { "fraunces": "Fraunces headings with Figtree text (editorial)", "figtree": "Figtree throughout (clean)", "bricolage": "Bricolage Grotesque headings with Figtree text (bold)", "system": "System fonts (fastest)" }, "default": "fraunces" },
+        { "id": "radius", "type": "select", "label": "Corners", "help": "One corner style for buttons, cards, fields and images.", "options": { "sharp": "Square", "soft": "Fine (barely rounded)", "round": "Rounded" }, "default": "soft" },
+        { "id": "turbo", "type": "toggle", "label": "App-like page changes", "text": "Change pages without a full reload, keep the cart drawer open across pages", "default": true },
+        { "id": "logo_dark", "type": "image", "label": "Logo for dark mode", "help": "Optional. Shown instead of the site logo when the dark scheme is on." }
+      ]
+    },
+    {
+      "id": "header",
+      "title": "Header",
+      "fields": [
+        { "id": "announce_show", "type": "toggle", "label": "Announcement bar", "text": "Show a short message above the header", "default": false },
+        { "id": "announce_text", "type": "text", "label": "Announcement text", "help": "One short line, for example a delivery promise or a current offer." },
+        { "id": "announce_link", "type": "link", "label": "Announcement link", "help": "Optional. The link text appears after the message." },
+        { "id": "sticky_header", "type": "toggle", "label": "Sticky header", "text": "Keep the header at the top while scrolling", "default": true },
+        { "id": "header_search", "type": "toggle", "label": "Search", "text": "Show the search button in the header", "default": true },
+        { "id": "header_account", "type": "toggle", "label": "Account link", "text": "Show a link to the customer account page (set it under Shop)", "default": true },
+        { "id": "header_cta", "type": "link", "label": "Header button", "help": "Optional. One button beside the menu on wide screens, for example New arrivals." }
+      ]
+    },
+    {
+      "id": "shop",
+      "title": "Shop",
+      "description": "Brisk works with the RP Shop plugin. Point these at the pages RP Shop uses.",
+      "fields": [
+        { "id": "shop_page", "type": "page", "label": "Shop page", "help": "The page that lists your products. Header search looks for products there." },
+        { "id": "cart_page", "type": "page", "label": "Cart page", "help": "The page with the cart. Needed for the cart button and the cart drawer." },
+        { "id": "account_page", "type": "page", "label": "Account page", "help": "The customer account page (My account)." },
+        { "id": "grid_columns", "type": "select", "label": "Products per row on wide screens", "options": { "auto": "As set in Shop > Settings", "3": "3", "4": "4", "5": "5" }, "default": "auto" },
+        { "id": "cart_drawer", "type": "toggle", "label": "Cart drawer", "text": "Add to cart opens a slide-out cart instead of leaving the page", "default": true },
+        { "id": "sticky_buy", "type": "toggle", "label": "Sticky buy bar on phones", "text": "Keep the price and Add to cart button at the bottom of product pages on phones", "default": true },
+        { "id": "free_shipping_bar", "type": "toggle", "label": "Free-shipping progress", "text": "Show how much more to spend for free shipping in the cart", "default": false },
+        { "id": "free_shipping_amount", "type": "number", "label": "Free shipping from", "help": "The order amount (in your store currency, before coupons and tax) that gets free shipping. Match your free shipping method in Shop > Settings > Shipping.", "default": 0 },
+        { "id": "trust_badges", "type": "repeater", "label": "Trust badges", "help": "Short promises under the Add to cart button. Only promises your store keeps.", "item": "Badge", "fields": [
+          { "id": "icon", "type": "select", "label": "Icon", "options": { "truck": "Delivery truck", "return": "Returns arrow", "shield": "Shield", "lock": "Lock", "gift": "Gift", "clock": "Clock", "leaf": "Leaf", "support": "Headset" }, "default": "truck" },
+          { "id": "text", "type": "text", "label": "Text" }
+        ] },
+        { "id": "related_products", "type": "toggle", "label": "Related products", "text": "Show related products on product pages", "default": true },
+        { "id": "shipping_info", "type": "textarea", "label": "Shipping information", "help": "Shown in a Shipping panel on every product page. Empty: no panel." },
+        { "id": "returns_info", "type": "textarea", "label": "Returns information", "help": "Shown in a Returns panel on every product page. Empty: no panel." }
+      ]
+    },
+    {
+      "id": "checkout",
+      "title": "Checkout",
+      "description": "The checkout shows only your logo, a secure checkout label and a link back to the cart, so shoppers can finish without distractions.",
+      "fields": [
+        { "id": "checkout_label", "type": "text", "label": "Header label", "default": "Secure checkout" },
+        { "id": "checkout_links", "type": "repeater", "label": "Footer links", "help": "Policy pages shown in the slim checkout footer, for example Shipping, Returns, Privacy, Terms.", "item": "Link", "fields": [ { "id": "link", "type": "link", "label": "Link" } ] }
+      ]
+    },
+    {
+      "id": "footer",
+      "title": "Footer",
+      "fields": [
+        { "id": "newsletter_title", "type": "text", "label": "Sign-up band heading", "help": "A band above the footer inviting visitors to sign up. Empty: no band." },
+        { "id": "newsletter_text", "type": "text", "label": "Sign-up band text" },
+        { "id": "newsletter_link", "type": "link", "label": "Sign-up band button", "help": "Where people sign up (a page or your newsletter service). A theme cannot store email addresses." },
+        { "id": "footer_text", "type": "textarea", "label": "About text", "help": "A sentence or two under your shop name. Empty: the site tagline." },
+        { "id": "footer_col1_title", "type": "text", "label": "Column 1 heading", "default": "Shop" },
+        { "id": "footer_col1_links", "type": "repeater", "label": "Column 1 links", "item": "Link", "fields": [ { "id": "link", "type": "link", "label": "Link" } ] },
+        { "id": "footer_col2_title", "type": "text", "label": "Column 2 heading", "default": "Help" },
+        { "id": "footer_col2_links", "type": "repeater", "label": "Column 2 links", "item": "Link", "fields": [ { "id": "link", "type": "link", "label": "Link" } ] },
+        { "id": "footer_col3_title", "type": "text", "label": "Column 3 heading", "default": "About" },
+        { "id": "footer_col3_links", "type": "repeater", "label": "Column 3 links", "item": "Link", "fields": [ { "id": "link", "type": "link", "label": "Link" } ] },
+        { "id": "social_links", "type": "repeater", "label": "Social links", "item": "Profile", "fields": [
+          { "id": "network", "type": "select", "label": "Network", "options": { "instagram": "Instagram", "facebook": "Facebook", "youtube": "YouTube", "linkedin": "LinkedIn", "mail": "Email", "other": "Other" }, "default": "instagram" },
+          { "id": "link", "type": "link", "label": "Profile address" }
+        ] },
+        { "id": "payment_methods", "type": "repeater", "label": "Payment methods", "help": "Names of the payment methods you accept, shown as small labels at the bottom.", "item": "Method", "fields": [ { "id": "name", "type": "text", "label": "Name" } ] },
+        { "id": "footer_copyright", "type": "text", "label": "Copyright line", "help": "Empty: the year and your site name." }
+      ]
+    }
+  ]
+}

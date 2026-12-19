@@ -1,0 +1,53 @@
+{# Brisk copy of RP Shop's parts/catalog.html (needs `shop` from catalog-query grid()). Same query names
+   (orderby, q, product-page) and the same forms; layout: category chips, then count and sort on one line.
+   Product search lives in the header; a search here shows "Results for" with a link back to all products. #}
+{% if shop %}
+{% include "plugins/rp-shop/templates/parts/cart-notice.html" %}
+{% if shop.categories %}
+<nav class="rps-cats brisk-chips" aria-label="{{ __("Product categories") }}">
+  <ul>
+    {% for t in shop.categories %}<li><a href="{{ t.url }}">{{ t.name }} <span class="rps-cats-count">{{ t.count }}</span></a></li>{% endfor %}
+  </ul>
+</nav>
+{% endif %}
+<div class="brisk-toolbar">
+  <p class="rps-result-count" role="status">
+    {% if shop.search %}{{ __("Results for “%s”", shop.search) }} · {% endif %}
+    {% if shop.total == 1 %}{{ __("1 product") }}{% else %}{{ __("%s products", shop.total or 0) }}{% endif %}
+    {% if shop.search %} · <a href="{{ shop.action }}">{{ __("Show all") }}</a>{% endif %}
+  </p>
+  {% if shop.total > 1 %}
+  <form class="rps-sort brisk-sort" method="get" action="{{ shop.action }}" data-turbo="true" data-brisk-autosubmit>
+    <label for="rps-orderby">{{ __("Sort by") }}</label>
+    <select id="rps-orderby" name="orderby">
+      {% for o in shop.sorts %}<option value="{{ o.value }}"{% if o.selected %} selected{% endif %}>{{ __(o.label) }}</option>{% endfor %}
+    </select>
+    {% if shop.search %}<input type="hidden" name="q" value="{{ shop.search }}">{% endif %}
+    <button type="submit" class="brisk-btn brisk-btn-ghost brisk-sort-go">{{ __("Sort") }}</button>
+  </form>
+  {% endif %}
+</div>
+{% if shop.products %}
+<ul class="rps-grid brisk-grid" style="--rps-cols: {{ shop.columns }}">
+  {% for p in shop.products %}{% set card_lcp = loop.index <= 4 %}{% include "plugins/rp-shop/templates/parts/product-card.html" %}{% endfor %}
+</ul>
+{% if shop.pagination.total > 1 %}
+<nav class="rps-pages" aria-label="{{ __("Product pages") }}">
+  <ul>
+    {% if shop.pagination.prev %}<li><a href="{{ shop.pagination.prev }}" rel="prev">{{ __("Previous") }}</a></li>{% endif %}
+    {% for pg in shop.pagination.pages %}
+    {% if not loop.first and pg.n > loop.previtem.n + 1 %}<li aria-hidden="true"><span class="rps-pages-gap">…</span></li>{% endif %}
+    <li>{% if pg.current %}<span aria-current="page">{{ pg.n }}</span>{% else %}<a href="{{ pg.url }}"><span class="rps-visually-hidden">{{ __("Page") }} </span>{{ pg.n }}</a>{% endif %}</li>
+    {% endfor %}
+    {% if shop.pagination.next %}<li><a href="{{ shop.pagination.next }}" rel="next">{{ __("Next") }}</a></li>{% endif %}
+  </ul>
+</nav>
+{% endif %}
+{% elif shop.past_end %}
+<p class="rps-empty">{{ __("This page has no products.") }} <a href="{{ shop.past_end }}">{{ __("Go to the first page") }}</a></p>
+{% elif shop.search %}
+<p class="rps-empty">{{ __("No products match your search.") }} <a href="{{ shop.action }}">{{ __("Show all products") }}</a></p>
+{% else %}
+<p class="rps-empty">{{ __("No products here yet.") }}</p>
+{% endif %}
+{% endif %}

@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- A RustPress theme demo (WordPress eXtended RSS). Imported with Appearance › Demos. -->
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>http://127.0.0.1:8080</wp:base_site_url>
+<wp:base_blog_url>http://127.0.0.1:8080</wp:base_blog_url>
+<wp:category><wp:term_id>1</wp:term_id><wp:category_nicename><![CDATA[uncategorized]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name><wp:category_description><![CDATA[]]></wp:category_description></wp:category>
+<item>
+<title>Ceramic Mug (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/ceramic-mug-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 00:12:27 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/ceramic-mug-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>21</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 00:12:27]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 00:12:27]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[ceramic-mug-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/ceramic-mug-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a terracotta ceramic mug with a cream glazed inside on a sand-coloured background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Linen Tote Bag (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/linen-tote-bag-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 00:12:27 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/linen-tote-bag-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>22</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 00:12:27]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 00:12:27]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[linen-tote-bag-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/linen-tote-bag-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a natural linen tote bag with long handles on a sage background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wool Beanie (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/wool-beanie-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 00:12:27 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/wool-beanie-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>23</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 00:12:27]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 00:12:27]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[wool-beanie-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/wool-beanie-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a charcoal ribbed wool beanie on a warm grey background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Desk Lamp (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/desk-lamp-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 00:12:27 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/desk-lamp-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>24</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 00:12:27]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 00:12:27]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 00:12:27]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[desk-lamp-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/desk-lamp-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of an olive green adjustable desk lamp with a warm glow on a cream background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Notebook Set (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/notebook-set-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:34:47 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/notebook-set-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>25</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:34:47]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:34:47]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:34:47]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:34:47]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[notebook-set-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/notebook-set-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of three stacked notebooks in rust, olive and cream with ribbon bookmarks on a blush background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Water Bottle (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/water-bottle-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:34:52 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/water-bottle-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>26</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:34:52]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:34:52]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:34:52]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:34:52]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[water-bottle-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/water-bottle-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a sage green stainless steel water bottle with a wooden cap on a pale mint background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Scented Candle (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/scented-candle-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:34:57 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/scented-candle-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>27</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:34:57]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:34:57]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:34:57]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:34:57]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[scented-candle-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/scented-candle-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a lit soy candle in an amber glass jar on a warm sand background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless Speaker (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/wireless-speaker-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:35:02 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/wireless-speaker-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>28</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:35:02]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:35:02]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:35:02]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:35:02]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[wireless-speaker-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/wireless-speaker-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a compact slate grey wireless speaker with a fabric grille on a fog grey background]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Home hero still life (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/home-hero-still-life-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:35:26 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/home-hero-still-life-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>29</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:35:26]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:35:26]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:35:26]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:35:26]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[home-hero-still-life-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/home-hero-still-life-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a still life on a wooden table: stacked notebooks, a terracotta mug, a lit candle and a small plant against a warm wall]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Workshop story scene (illustration)</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/workshop-story-scene-illustration.webp</link>
+<pubDate>Sat, 19 Dec 2026 04:35:33 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/workshop-story-scene-illustration.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>30</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:35:33]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:35:33]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:35:33]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:35:33]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[workshop-story-scene-illustration]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/workshop-story-scene-illustration.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Illustration of a desk corner with an olive desk lamp shining on an open notebook and a pencil]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Welcome to the journal</title>
+<link>http://127.0.0.1:8080/2026/12/18/welcome-to-the-journal/</link>
+<pubDate>Fri, 18 Dec 2026 20:26:06 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=1</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>This is the journal of the Brisk demo shop. Posts you write appear here, laid out by the theme: a quiet serif title, generous line spacing and room for large images.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Use posts for news, new arrivals, care guides or the story behind a product. Edit or delete this one, then start writing your own.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Posts you write appear here, laid out by the Brisk theme.]]></excerpt:encoded>
+<wp:post_id>1</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 20:26:06]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 20:26:06]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:13:41]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:13:41]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[welcome-to-the-journal]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/about/</link>
+<pubDate>Fri, 18 Dec 2026 20:26:06 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=2</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is a demo shop for Brisk, a RustPress theme for stores that run RP Shop. It shows how a small shop of everyday objects looks with the theme: the home page, the shop, product pages, the cart drawer and a distraction-free checkout.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The products are samples and their pictures are drawings made for the demo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Make it yours</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Replace this text with your own story in the block editor.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Add your products and photos in Shop › Products.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pick colours, fonts and corners in Appearance › Theme Options.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:image {"id":30,"sizeSlug":"large","linkDestination":"none","align":"wide"} -->
+<figure class="wp-block-image alignwide size-large"><img src="/rp-content/uploads/2026/12/workshop-story-scene-illustration.webp" alt="Illustration of a desk corner with an olive desk lamp shining on an open notebook and a pencil" class="wp-image-30"></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>2</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 20:26:06]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 20:26:06]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:13:39]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:13:39]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Ceramic Mug</title>
+<link>http://127.0.0.1:8080/product/ceramic-mug/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=4</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A sturdy stoneware mug with a glazed inside and a comfortable handle.</p>
+<p>Holds about 350 ml. Safe for the dishwasher and microwave.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[A sturdy stoneware mug with a glazed inside and a comfortable handle.]]></excerpt:encoded>
+<wp:post_id>4</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:13:37]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:13:37]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[ceramic-mug]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-MUG-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[14.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[14.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[21]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Linen Tote Bag</title>
+<link>http://127.0.0.1:8080/product/linen-tote-bag/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:39 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=5</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A roomy everyday tote in natural linen with reinforced handles.</p>
+<p>Fits a laptop and a few groceries.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>5</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:39]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:39]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:02]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:02]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[linen-tote-bag]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-TOTE-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[32.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[24.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[24.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[22]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wool Beanie</title>
+<link>http://127.0.0.1:8080/product/wool-beanie/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:40 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=6</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A soft, ribbed beanie knitted from merino wool.</p>
+<p>Choose a colour. One size fits most adults.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>6</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:40]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:40]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:04]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:04]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[wool-beanie]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="variable"><![CDATA[variable]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-BEANIE]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[22.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[23]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Desk Lamp</title>
+<link>http://127.0.0.1:8080/product/desk-lamp/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:42 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=10</guid>
+<description></description>
+<content:encoded><![CDATA[<p>An adjustable desk lamp with a warm, dimmable light.</p>
+<p>The arm reaches over the desk and the base stays steady.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>10</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:42]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:42]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:06]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:06]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[desk-lamp]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-LAMP-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[48.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[48.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[24]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Notebook Set</title>
+<link>http://127.0.0.1:8080/product/notebook-set/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:44 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=11</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Three lined notebooks with thick, smooth paper.</p>
+<p>Each notebook has 96 pages and a ribbon bookmark.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>11</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:44]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:44]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:08]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:08]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[notebook-set]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-NOTE-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[18.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[13.50]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[13.50]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[25]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Water Bottle</title>
+<link>http://127.0.0.1:8080/product/water-bottle/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:45 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=12</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A stainless steel bottle that keeps drinks cold for a day.</p>
+<p>The lid is leak-resistant and the bottle fits most bike holders.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>12</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:45]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:45]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:10]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:10]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[water-bottle]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-BOTTLE-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[26.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[26.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[26]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Scented Candle</title>
+<link>http://127.0.0.1:8080/product/scented-candle/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:48 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=13</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A soy wax candle with a cotton wick and a calm cedar scent.</p>
+<p>Burns for about 40 hours.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>13</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:48]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:48]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:12]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:12]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[scented-candle]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-CANDLE-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[19.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[19.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[outofstock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[27]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless Speaker</title>
+<link>http://127.0.0.1:8080/product/wireless-speaker/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:49 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=14</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A small Bluetooth speaker with clear sound and a fabric grille.</p>
+<p>Battery lasts up to 12 hours on one charge.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>14</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:49]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:49]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 04:42:13]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 04:42:13]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[wireless-speaker]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-SPEAKER-01]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[65.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[65.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[28]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Shop</title>
+<link>http://127.0.0.1:8080/shop/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:51 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=15</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>15</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:51]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:51]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-18 21:30:51]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-18 21:30:51]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[shop]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Cart</title>
+<link>http://127.0.0.1:8080/cart/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:52 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=16</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:shortcode -->
+[woocommerce_cart]
+<!-- /wp:shortcode -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>16</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:52]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:52]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-18 21:30:52]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-18 21:30:52]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[cart]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Checkout</title>
+<link>http://127.0.0.1:8080/checkout/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:54 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=17</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:shortcode -->
+[woocommerce_checkout]
+<!-- /wp:shortcode -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>17</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:54]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:54]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-18 21:30:54]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-18 21:30:54]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[checkout]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>My account</title>
+<link>http://127.0.0.1:8080/my-account/</link>
+<pubDate>Fri, 18 Dec 2026 21:30:56 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=18</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:shortcode -->
+[woocommerce_my_account]
+<!-- /wp:shortcode -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>18</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 21:30:56]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 21:30:56]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-18 21:30:56]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-18 21:30:56]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[my-account]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Home</title>
+<link>http://127.0.0.1:8080/</link>
+<pubDate>Sat, 19 Dec 2026 04:43:27 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=31</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"brisk-hero"} -->
+<div class="wp-block-group alignfull brisk-hero"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">Brisk demo shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Everyday objects, chosen with care</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A small shop of useful things for home, desk and day. This store is a demo of the Brisk theme.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/shop/">Shop the collection</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#story">Read our story</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:image {"id":29,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/rp-content/uploads/2026/12/home-hero-still-life-illustration.webp" alt="Illustration of a still life on a wooden table: stacked notebooks, a terracotta mug, a lit candle and a small plant against a warm wall" class="wp-image-29"></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-tiles"} -->
+<div class="wp-block-group alignwide brisk-tiles"><!-- wp:group {"className":"brisk-section-head","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<div class="wp-block-group brisk-section-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">Three favourites</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="/shop/">See all products</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":24,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/desk-lamp-illustration.webp" alt="Illustration of an olive green adjustable desk lamp with a warm glow" class="wp-image-24"></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><a href="/product/desk-lamp/">The desk lamp</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":22,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/linen-tote-bag-illustration.webp" alt="Illustration of a natural linen tote bag with long handles" class="wp-image-22"></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><a href="/product/linen-tote-bag/">The linen tote</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":27,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/scented-candle-illustration.webp" alt="Illustration of a lit soy candle in an amber glass jar" class="wp-image-27"></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><a href="/product/scented-candle/">The cedar candle</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-featured"} -->
+<div class="wp-block-group alignwide brisk-featured"><!-- wp:group {"className":"brisk-section-head","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<div class="wp-block-group brisk-section-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">From the shop</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="/shop/">Shop all</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":21,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/ceramic-mug-illustration.webp" alt="Illustration of a terracotta ceramic mug" class="wp-image-21"></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/ceramic-mug/">Ceramic Mug</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Stoneware, about 350 ml</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":25,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/notebook-set-illustration.webp" alt="Illustration of three stacked notebooks in rust, olive and cream" class="wp-image-25"></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/notebook-set/">Notebook Set</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Three lined notebooks</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":26,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/water-bottle-illustration.webp" alt="Illustration of a sage green stainless steel water bottle" class="wp-image-26"></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/water-bottle/">Water Bottle</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Keeps drinks cold</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":28,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/wireless-speaker-illustration.webp" alt="Illustration of a compact slate grey wireless speaker" class="wp-image-28"></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/wireless-speaker/">Wireless Speaker</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Small, with a fabric grille</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","anchor":"story","className":"brisk-split"} -->
+<div id="story" class="wp-block-group alignwide brisk-split"><!-- wp:media-text {"mediaId":30,"mediaLink":"","mediaType":"image","verticalAlignment":"center"} -->
+<div class="wp-block-media-text is-stacked-on-mobile is-vertically-aligned-center"><figure class="wp-block-media-text__media"><img src="/rp-content/uploads/2026/12/workshop-story-scene-illustration.webp" alt="Illustration of a desk corner with an olive desk lamp shining on an open notebook and a pencil" class="wp-image-30 size-full"></figure><div class="wp-block-media-text__content"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Made to show what Brisk can do</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Brisk is a RustPress theme for shops running RP Shop. Every section on this page is an ordinary block you can edit, move or delete in the block editor.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The product pictures are drawings made for this demo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/shop/">Browse the products</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:media-text --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-faq"} -->
+<div class="wp-block-group alignwide brisk-faq"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"33%"} -->
+<div class="wp-block-column" style="flex-basis:33%"><!-- wp:heading -->
+<h2 class="wp-block-heading">Questions</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>About this demo and the Brisk theme.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:details -->
+<details class="wp-block-details"><summary>Is this a real shop?</summary><!-- wp:paragraph -->
+<p>No. It is a demo of the Brisk theme, with sample products and drawings.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>How do I change this page?</summary><!-- wp:paragraph -->
+<p>Open it in the block editor. Each heading, text, image and button is its own block.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Where are the colours and fonts set?</summary><!-- wp:paragraph -->
+<p>In Appearance › Theme Options › Brand: accent colour, fonts, corners and colour scheme.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>What does the checkout look like?</summary><!-- wp:paragraph -->
+<p>Distraction free: only your logo, a secure checkout label and a link back to the cart.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>31</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 04:43:27]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 04:43:27]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:14:36]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:14:36]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[home]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title></title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=19</link>
+<pubDate>Fri, 18 Dec 2026 22:51:15 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=19</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>19</wp:post_id>
+<wp:post_date><![CDATA[2026-12-18 22:51:15]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-18 22:51:15]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:01:54]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:01:54]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[untitled]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[15]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=35</link>
+<pubDate>Sat, 19 Dec 2026 05:01:54 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=35</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>35</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 05:01:54]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 05:01:54]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 05:01:54]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 05:01:54]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[open]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[2]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

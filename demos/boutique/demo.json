@@ -1,0 +1,101 @@
+{
+  "title": "Brisk boutique",
+  "description": "A small editorial shop of everyday objects: home page, shop, eight sample products with drawings, About page, menu and theme options.",
+  "requires": [
+    "rp-shop"
+  ],
+  "front_page": "home",
+  "posts_page": "",
+  "menus": {
+    "primary": "Main navigation"
+  },
+  "options": {
+    "shop_page": {
+      "page": "shop"
+    },
+    "cart_page": {
+      "page": "cart"
+    },
+    "announce_show": true,
+    "announce_text": "A demo shop for the Brisk theme: sample products and drawings.",
+    "trust_badges": [
+      {
+        "icon": "lock",
+        "text": "Secure checkout"
+      },
+      {
+        "icon": "truck",
+        "text": "Delivery costs shown before you pay"
+      }
+    ],
+    "returns_info": "This is a demo shop, so there are no returns.\nYour own returns policy goes here: how long customers have and how to send items back.",
+    "footer_text": "A demo shop for Brisk, a RustPress theme. The products are samples and the pictures are drawings.",
+    "footer_col1_title": "Shop",
+    "footer_col1_links": [
+      {
+        "link": {
+          "text": "All products",
+          "target": "post:15",
+          "url": "http://127.0.0.1:8080/shop/",
+          "new_tab": false
+        }
+      },
+      {
+        "link": {
+          "text": "Cart",
+          "target": "post:16",
+          "url": "http://127.0.0.1:8080/cart/",
+          "new_tab": false
+        }
+      }
+    ],
+    "footer_col2_title": "Help",
+    "footer_col2_links": [
+      {
+        "link": {
+          "text": "My account",
+          "target": "post:18",
+          "url": "http://127.0.0.1:8080/my-account/",
+          "new_tab": false
+        }
+      }
+    ],
+    "footer_col3_title": "About",
+    "footer_col3_links": [
+      {
+        "link": {
+          "text": "About this shop",
+          "target": "post:2",
+          "url": "http://127.0.0.1:8080/about/",
+          "new_tab": false
+        }
+      }
+    ],
+    "checkout_links": [
+      {
+        "link": {
+          "text": "About this shop",
+          "target": "post:2",
+          "url": "http://127.0.0.1:8080/about/",
+          "new_tab": false
+        }
+      }
+    ]
+  },
+  "widgets": {
+    "sidebar-1": [
+      "<!-- wp:search /-->",
+      "<!-- wp:heading {\"level\":2,\"className\":\"widget-title\"} -->\n<h2 class=\"wp-block-heading widget-title\">Recent Posts</h2>\n<!-- /wp:heading -->\n<!-- wp:latest-posts {\"postsToShow\":5} /-->",
+      "<!-- wp:heading {\"level\":2,\"className\":\"widget-title\"} -->\n<h2 class=\"wp-block-heading widget-title\">Recent Comments</h2>\n<!-- /wp:heading -->\n<!-- wp:latest-comments {\"commentsToShow\":5} /-->",
+      "<!-- wp:heading {\"level\":2,\"className\":\"widget-title\"} -->\n<h2 class=\"wp-block-heading widget-title\">Archives</h2>\n<!-- /wp:heading -->\n<!-- wp:archives /-->",
+      "<!-- wp:heading {\"level\":2,\"className\":\"widget-title\"} -->\n<h2 class=\"wp-block-heading widget-title\">Categories</h2>\n<!-- /wp:heading -->\n<!-- wp:categories /-->"
+    ]
+  },
+  "settings": {
+    "blogname": "Brisk boutique",
+    "blogdescription": "Everyday objects, chosen with care",
+    "posts_per_page": "10",
+    "date_format": "F j, Y",
+    "time_format": "g:i a"
+  }
+}

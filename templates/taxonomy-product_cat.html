@@ -1,0 +1,16 @@
+{% extends "parts/base.html" %}
+{# Brisk product category page (replaces RP Shop's; same `shop` data and catalog part). #}
+{% block main %}
+<div class="rps-catalog brisk-catalog">
+  <header class="rps-catalog-head brisk-catalog-head">
+    <nav class="brisk-crumbs" aria-label="{{ __("Breadcrumb") }}"><ol>
+      <li><a href="{{ site.home }}">{{ __("Home") }}</a></li>
+      {% if options.shop_page and options.shop_page.url %}<li><a href="{{ options.shop_page.url }}">{{ options.shop_page.title or __("Shop") }}</a></li>{% endif %}
+      <li><span aria-current="page">{{ shop.term_name if shop and shop.term_name else (archive.name if archive else __("Products")) }}</span></li>
+    </ol></nav>
+    <h1 class="rps-catalog-title">{{ shop.term_name if shop and shop.term_name else (archive.name if archive else __("Products")) }}</h1>
+    {% if archive and archive.description %}<p class="rps-catalog-intro">{{ archive.description|striptags }}</p>{% endif %}
+  </header>
+  {% include "plugins/rp-shop/templates/parts/catalog.html" %}
+</div>
+{% endblock %}

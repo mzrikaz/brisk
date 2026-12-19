@@ -1,0 +1,11 @@
+{# Link options print only with a safe address: http(s), mailto, or a same-site path; never broken targets.
+   a(l, cls, inner): l = a link option {text, url, new_tab, broken}; inner = HTML to print instead of l.text. #}
+{% macro ok(u) -%}
+{%- set u = (u or "")|string -%}
+{%- if u and "\t" not in u and "\n" not in u and "\r" not in u and (u[:7]|lower == "http://" or u[:8]|lower == "https://" or u[:7]|lower == "mailto:" or (u[:1] == "/" and u[1:2] not in ["/", "\\"])) -%}1{%- endif -%}
+{%- endmacro %}
+{% macro a(l, cls="", label="") -%}
+{%- if l and l.url and not l.broken and ok(l.url) == "1" -%}
+<a href="{{ l.url }}"{% if cls %} class="{{ cls }}"{% endif %}{% if label %} aria-label="{{ label }}"{% endif %}{% if l.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ caller() if caller is defined else l.text }}</a>
+{%- endif -%}
+{%- endmacro %}

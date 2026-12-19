@@ -1,0 +1,8 @@
+{% if posts %}
+<div class="brisk-posts">
+  {% for p in posts %}{% include "parts/card.html" %}{% endfor %}
+</div>
+{% include "parts/pagination.html" %}
+{% else %}
+<p class="brisk-empty">{% if is.search %}{{ __("Nothing matched your search. Try other words.") }}{% else %}{{ __("Nothing here yet.") }}{% endif %}</p>
+{% endif %}

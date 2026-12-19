@@ -1,0 +1,12 @@
+{% extends layout %}
+{# Brisk copy of RP Shop's archive-product.html (the Shop page). The page's own content, if any, shows as the intro. #}
+{% block main %}
+<div class="rps-catalog brisk-catalog">
+  <header class="rps-catalog-head brisk-catalog-head">
+    <h1 class="rps-catalog-title">{{ post.title|safe if post else __("Shop") }}</h1>
+    {% if post and post.password_required %}{% include "plugins/rp-shop/templates/parts/protected-form.html" %}
+    {% elif post and post.content %}<div class="rps-catalog-intro entry-content">{{ post.content|safe }}</div>{% endif %}
+  </header>
+  {% if not (post and post.password_required) %}{% include "plugins/rp-shop/templates/parts/catalog.html" %}{% endif %}
+</div>
+{% endblock %}

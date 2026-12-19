@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "./assets/css/components.css";
+@import "./assets/css/blocks.css";
+@import "./assets/css/patterns.css";
+@import "./assets/css/shop.css";
+@source "./parts";
+@source "./templates";
+
+/* Brisk tokens. Raw values live in --b-* (light and dark sets); Tailwind names map to them.
+   html[data-scheme] = Theme Options choice: light | dark | auto (auto follows the device).
+   No light-dark(): the compiler rewrites it. */
+@custom-variant dark (&:where([data-scheme="dark"], [data-scheme="dark"] *));
+
+@theme {
+  --color-canvas: var(--b-bg);
+  --color-surface: var(--b-surface);
+  --color-sunken: var(--b-sunken);
+  --color-ink: var(--b-text);
+  --color-muted: var(--b-muted);
+  --color-line: var(--b-line);
+  --color-field: var(--b-field);
+  --color-accent: var(--b-accent);
+  --color-accent-hover: var(--b-accent-hover);
+  --color-accent-ink: var(--b-accent-ink);
+  --color-focus: var(--b-focus);
+  --color-success: var(--b-success);
+  --color-warning: var(--b-warning);
+  --color-danger: var(--b-danger);
+
+  --font-sans: var(--b-font-body);
+  --font-display: var(--b-font-head);
+
+  /* Scale 1.25 on a 16px body; display sizes fluid. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.375rem, 1.25rem + 0.5vw, 1.5625rem);
+  --text-3xl: clamp(1.625rem, 1.4rem + 1vw, 1.953rem);
+  --text-4xl: clamp(2rem, 1.6rem + 1.8vw, 2.75rem);
+  --text-display: clamp(2.375rem, 1.7rem + 3vw, 4rem);
+  --text-display--line-height: 1.08;
+
+  --radius-card: var(--b-radius);
+  --radius-control: var(--b-radius);
+  --shadow-pop: 0 16px 40px -16px rgb(20 20 18 / 0.35);
+  --ease-out-brisk: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Self-hosted Google Fonts (OFL). Paths are relative to assets/build.css; only faces a page uses download. */
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/figtree-normal-400-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 500 600; font-display: swap; src: url("fonts/fraunces-normal-500-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("fonts/bricolage-grotesque-normal-600-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@layer base {
+  :root {
+    --b-font-body: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --b-font-head: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+    --b-radius: 3px;
+    --b-dur: 200ms;
+    --b-header-h: 4rem;
+    --b-frame: 96rem;
+    /* Light set: warm paper and ink. Contrast on --b-bg: text 15:1, muted 6.3:1, accent 8.7:1, field border 3.5:1. */
+    --b-bg-l: #f5f1ea; --b-surface-l: #fbf9f5; --b-sunken-l: #ebe5da;
+    --b-text-l: #1e1c19; --b-muted-l: #5f594f; --b-line-l: #dcd4c6; --b-field-l: #8c8476;
+    /* Dark set: lighter surfaces step by step, lower saturation. */
+    --b-bg-d: #171613; --b-surface-d: #1f1d1a; --b-sunken-d: #282622;
+    --b-text-d: #efe9df; --b-muted-d: #aaa295; --b-line-d: #38352f; --b-field-d: #7d766a;
+
+    color-scheme: light;
+    --b-bg: var(--b-bg-l); --b-surface: var(--b-surface-l); --b-sunken: var(--b-sunken-l);
+    --b-text: var(--b-text-l); --b-muted: var(--b-muted-l); --b-line: var(--b-line-l); --b-field: var(--b-field-l);
+    --b-accent: var(--opt-accent, #3f4a2b);
+    --b-accent-ink: #ffffff;
+    --b-success: #276237; --b-warning: #845400; --b-danger: #a1222d;
+    --b-accent-hover: color-mix(in oklab, var(--b-accent) 82%, #000);
+    --b-focus: var(--b-accent);
+    -webkit-text-size-adjust: 100%;
+  }
+  :root[data-scheme="dark"] {
+    color-scheme: dark;
+    --b-bg: var(--b-bg-d); --b-surface: var(--b-surface-d); --b-sunken: var(--b-sunken-d);
+    --b-text: var(--b-text-d); --b-muted: var(--b-muted-d); --b-line: var(--b-line-d); --b-field: var(--b-field-d);
+    --b-accent: var(--opt-accent_dark, #b8c596);
+    --b-accent-ink: #171a10;
+    --b-success: #8fd0a0; --b-warning: #e5c06b; --b-danger: #f2a0a6;
+    --b-accent-hover: color-mix(in oklab, var(--b-accent) 85%, #fff);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root[data-scheme="auto"] {
+      color-scheme: dark;
+      --b-bg: var(--b-bg-d); --b-surface: var(--b-surface-d); --b-sunken: var(--b-sunken-d);
+      --b-text: var(--b-text-d); --b-muted: var(--b-muted-d); --b-line: var(--b-line-d); --b-field: var(--b-field-d);
+      --b-accent: var(--opt-accent_dark, #b8c596);
+      --b-accent-ink: #171a10;
+      --b-success: #8fd0a0; --b-warning: #e5c06b; --b-danger: #f2a0a6;
+      --b-accent-hover: color-mix(in oklab, var(--b-accent) 85%, #fff);
+    }
+  }
+  /* Font pairings (Theme Options > Brand > Fonts). Default: Fraunces headings, Figtree text. Body is Figtree except "system". */
+  :root.brisk-font-figtree { --b-font-head: var(--b-font-body); }
+  :root.brisk-font-bricolage { --b-font-head: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif; }
+  :root.brisk-font-system { --b-font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --b-font-head: var(--b-font-body); }
+  /* Corner style. One radius for cards, buttons and fields. */
+  :root.brisk-radius-sharp { --b-radius: 0px; }
+  :root.brisk-radius-round { --b-radius: 10px; }
+
+  html, body { overflow-x: clip; }
+  body { @apply bg-canvas text-ink font-sans antialiased text-base leading-relaxed; }
+  h1, h2, h3, h4, h5, h6 { font-family: var(--b-font-head); font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; overflow-wrap: anywhere; text-wrap: balance; }
+  :root.brisk-font-figtree :is(h1, h2, h3, h4), :root.brisk-font-system :is(h1, h2, h3, h4) { font-weight: 600; }
+  :root.brisk-font-bricolage :is(h1, h2, h3, h4) { font-weight: 600; letter-spacing: -0.02em; }
+  a { color: inherit; }
+  img, video { max-width: 100%; height: auto; }
+  :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  ::selection { background: color-mix(in oklab, var(--color-accent) 25%, transparent); }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  }
+}

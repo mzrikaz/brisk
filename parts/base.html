@@ -1,0 +1,47 @@
+{%- set scheme = options.color_scheme if options.color_scheme in ["light", "dark", "auto"] else "light" -%}
+{%- set font = options.font_pair if options.font_pair in ["figtree", "fraunces", "bricolage", "system"] else "fraunces" -%}
+{%- set radius = options.radius if options.radius in ["sharp", "soft", "round"] else "soft" -%}
+{%- set turbo_on = options.turbo is not defined or options.turbo -%}
+{%- set sticky = options.sticky_header is not defined or options.sticky_header -%}
+{%- set cols = options.grid_columns if options.grid_columns in ["3", "4", "5"] else "" -%}
+{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else "") -%}
+{#- Checkout (and its order-pay / order-received views) is distraction free: own slim header and footer, no drawer. -#}
+{%- set focus_mode = shop_page == "checkout" -%}
+{%- set drawer_on = cart_url and (options.cart_drawer is not defined or options.cart_drawer) and shop_page not in ["cart", "checkout"] -%}
+{%- set free_amount = options.free_shipping_amount|float if options.free_shipping_bar and options.free_shipping_amount else 0 -%}
+{#- Pages whose plugin scripts expect a full load (checkout, account, product options) leave Turbo. -#}
+{%- set full_load = shop_page in ["checkout", "account"] or (post and post.type == "product" and post.data and post.data.variable) -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" dir="{{ site.dir }}" class="brisk brisk-font-{{ font }} brisk-radius-{{ radius }}{% if sticky %} brisk-sticky{% endif %}{% if cols %} brisk-cols-{{ cols }}{% endif %}" data-scheme="{{ scheme }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<script src="{{ theme_url }}assets/js/brisk-early.js"></script>
+{% if font != "system" %}<link rel="preload" href="{{ theme_url }}assets/fonts/figtree-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>{% endif %}
+{% if font == "fraunces" %}<link rel="preload" href="{{ theme_url }}assets/fonts/fraunces-normal-500-600-latin.woff2" as="font" type="font/woff2" crossorigin>{% endif %}
+<link rel="stylesheet" href="{{ theme_css }}" data-turbo-track="reload">
+{% if turbo_on %}
+{% if full_load %}<meta name="turbo-visit-control" content="reload">{% endif %}
+{% if shop_page %}<meta name="turbo-cache-control" content="no-cache">{% endif %}
+<meta name="turbo-prefetch" content="true">
+<script type="module" src="{{ theme_url }}assets/js/turbo-8.0.23.js" data-turbo-track="reload"></script>
+{% endif %}
+<script type="module" src="{{ theme_url }}assets/js/brisk.js" data-turbo-track="reload"></script>
+{{ wp_head|safe }}
+</head>
+{#- body is swapped on every Turbo visit, html is not: per-page flags live here. -#}
+<body class="{{ body_class }} min-h-dvh flex flex-col{% if focus_mode %} brisk-focus{% endif %}"{% if free_amount > 0 %} data-brisk-free="{{ free_amount }}" data-brisk-free-away="{{ __("Spend %s more for free shipping.") }}" data-brisk-free-done="{{ __("Your order ships free.") }}"{% endif %}>
+<div data-turbo="false">{{ admin_bar|safe }}</div>
+{{ wp_body_open|safe }}
+<a class="brisk-skip" href="#content">{{ __("Skip to content") }}</a>
+{% if focus_mode %}{% include "parts/checkout-header.html" %}{% else %}{% include "parts/announcement.html" %}
+{% include "parts/header.html" %}{% endif %}
+<main id="content" class="flex-1" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+{% if focus_mode %}{% include "parts/checkout-footer.html" %}{% else %}{% include "parts/footer.html" %}{% endif %}
+{% if drawer_on %}{% include "parts/cart-drawer.html" %}{% endif %}
+{{ wp_footer|safe }}
+</body>
+</html>

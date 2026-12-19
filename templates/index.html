@@ -1,0 +1,17 @@
+{% extends "parts/base.html" %}
+{% block main %}
+<div class="brisk-wrap">
+  <header class="brisk-page-head">
+    {% if archive %}
+    <h1>{{ archive.name or archive.title|striptags }}</h1>
+    {% if archive.description %}<div class="brisk-desc">{{ archive.description|striptags }}</div>{% endif %}
+    {% elif is.front_page %}
+    <h1>{{ site.name }}</h1>
+    {% if site.description %}<p>{{ site.description }}</p>{% endif %}
+    {% else %}
+    <h1>{{ page_title|striptags if not is.home else __("Journal") }}</h1>
+    {% endif %}
+  </header>
+  {% include "parts/post-list.html" %}
+</div>
+{% endblock %}

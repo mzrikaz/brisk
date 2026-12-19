@@ -1,0 +1,58 @@
+{% import "parts/icons.html" as icons %}
+{% import "parts/links.html" as links %}
+{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else "") -%}
+{%- set search_on = options.header_search is not defined or options.header_search -%}
+{%- set account_on = (options.header_account is not defined or options.header_account) and options.account_page and options.account_page.url -%}
+{#- Search goes to the Shop page's product search when one is set, else the site search. -#}
+{%- set search_action = options.shop_page.url if options.shop_page and options.shop_page.url else site.home -%}
+{%- set search_name = "q" if options.shop_page and options.shop_page.url else "s" -%}
+{#- Editorial header: menu left, logo centred, tools right (one grid row; phones: menu button left). -#}
+<header class="brisk-header" id="brisk-header">
+  <div class="brisk-wrap brisk-header-row">
+    <div class="brisk-header-start">
+      {% if nav %}
+      <button type="button" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-nav-toggle" data-brisk-menu aria-controls="brisk-nav" aria-expanded="false" aria-label="{{ __("Menu") }}">{{ icons.icon("menu", 22, "brisk-icon-open") }}<span class="brisk-icon-close" hidden>{{ icons.icon("x", 22) }}</span></button>
+      <nav id="brisk-nav" class="brisk-nav" aria-label="{{ __("Primary") }}">
+        <ul>
+          {% for item in nav %}
+          <li><a href="{{ item.url }}"{% if item.target %} target="{{ item.target }}" rel="noopener"{% endif %}{% if item.current %} aria-current="page"{% endif %}>{{ item.title }}</a>
+            {%- if item.children %}
+            <ul class="sub-menu">{% for child in item.children %}<li><a href="{{ child.url }}"{% if child.target %} target="{{ child.target }}" rel="noopener"{% endif %}{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>{% endfor %}</ul>
+            {%- endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+    </div>
+    <a href="{{ site.home }}" rel="home" class="brisk-logo"{% if is.front_page %} aria-current="page"{% endif %}>
+      {%- if site.logo -%}
+      <img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ site.logo.width }}" height="{{ site.logo.height }}"{% if options.logo_dark %} class="brisk-logo-light"{% endif %}>
+      {%- if options.logo_dark %}<img src="{{ options.logo_dark.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ options.logo_dark.width }}" height="{{ options.logo_dark.height }}" class="brisk-logo-dark">{% endif -%}
+      {%- else -%}{{ site.name }}{%- endif -%}
+    </a>
+    <div class="brisk-tools">
+      {{ links.a(options.header_cta, "brisk-textlink brisk-cta") }}
+      {% if search_on %}
+      <a href="{{ search_action }}{% if search_name == "s" %}?s={% endif %}" class="brisk-btn brisk-btn-ghost brisk-btn-icon" data-brisk-search-open aria-label="{{ __("Search") }}">{{ icons.icon("search", 20) }}</a>
+      {% endif %}
+      {% if account_on %}
+      <a href="{{ options.account_page.url }}" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-account-link" data-turbo="false" aria-label="{{ __("Account") }}">{{ icons.icon("user", 20) }}</a>
+      {% endif %}
+      {% if cart_url %}
+      <a href="{{ cart_url }}" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-cart-btn" data-brisk-cart-open>{{ icons.icon("bag", 20) }}<span class="brisk-sr" data-brisk-count-label>{{ __("Cart") }}</span><span class="brisk-count" data-brisk-count aria-hidden="true" hidden></span><span class="rps-cart-count" hidden></span></a>
+      {% endif %}
+    </div>
+  </div>
+  {% if search_on %}
+  <dialog class="brisk-dialog" id="brisk-search" aria-label="{{ __("Search") }}">
+    <form class="brisk-search-form" role="search" method="get" action="{{ search_action }}" data-turbo="true">
+      <label for="brisk-search-input" class="brisk-sr">{% if search_name == "q" %}{{ __("Search products") }}{% else %}{{ __("Search") }}{% endif %}</label>
+      {{ icons.icon("search", 20, "brisk-search-icon") }}
+      <input id="brisk-search-input" class="brisk-search-input" type="search" name="{{ search_name }}" maxlength="100" autocomplete="off" placeholder="{% if search_name == "q" %}{{ __("Search products") }}{% else %}{{ __("Search") }}{% endif %}">
+      <button type="submit" class="brisk-btn brisk-btn-primary">{{ __("Search") }}</button>
+      <button type="button" class="brisk-btn brisk-btn-ghost brisk-btn-icon" data-brisk-close aria-label="{{ __("Close search") }}">{{ icons.icon("x") }}</button>
+    </form>
+  </dialog>
+  {% endif %}
+</header>

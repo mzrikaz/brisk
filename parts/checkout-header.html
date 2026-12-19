@@ -1,0 +1,15 @@
+{% import "parts/icons.html" as icons %}
+{#- Distraction-free checkout header: back to cart, logo, secure label. No menu, search, account or announcement. -#}
+{#- RP Shop sets shop_cart_url to "" in Buy now mode on purpose (no cart there): then no back link. -#}
+{%- set back_url = shop_cart_url or "" -%}
+<header class="brisk-focus-header">
+  <div class="brisk-wrap brisk-focus-row">
+    <div class="brisk-focus-back">
+      {% if back_url %}<a href="{{ back_url }}" class="brisk-textlink" data-turbo="false">{{ icons.icon("arrow-left", 18, "brisk-flip") }}<span>{{ __("Back to cart") }}</span></a>{% endif %}
+    </div>
+    <a href="{{ site.home }}" rel="home" class="brisk-logo brisk-focus-logo">
+      {%- if site.logo -%}<img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ site.logo.width }}" height="{{ site.logo.height }}">{%- else -%}{{ site.name }}{%- endif -%}
+    </a>
+    <p class="brisk-focus-secure">{{ icons.icon("lock", 16) }}<span>{{ options.checkout_label or __("Secure checkout") }}</span></p>
+  </div>
+</header>

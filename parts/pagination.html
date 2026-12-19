@@ -1,0 +1,9 @@
+{% if pagination and pagination.total > 1 %}
+<nav class="brisk-pages" aria-label="{{ __("Pages") }}">
+  <ul>
+    {% if pagination.prev %}<li><a href="{{ pagination.prev }}" rel="prev">{{ __("Previous") }}</a></li>{% endif %}
+    <li><span aria-current="page">{{ __("Page %s of %s", pagination.current, pagination.total) }}</span></li>
+    {% if pagination.next %}<li><a href="{{ pagination.next }}" rel="next">{{ __("Next") }}</a></li>{% endif %}
+  </ul>
+</nav>
+{% endif %}
