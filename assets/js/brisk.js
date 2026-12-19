@@ -20,6 +20,7 @@ function setMenu(open) {
 let lastTrigger = null;
 function openDialog(dlg, trigger) {
   if (!dlg || dlg.open || typeof dlg.showModal !== 'function') return false;
+  setMenu(false); // a dialog over an open menu would leave two layers fighting for Escape and focus
   lastTrigger = trigger || document.activeElement;
   dlg.showModal();
   return true;
@@ -60,18 +61,67 @@ function loadCart(reload) {
   if (!f) return;
   const src = f.getAttribute('data-src');
   if (!src || !sameOrigin(src)) return;
-  if (!f.getAttribute('src')) f.setAttribute('src', src);
-  else if (reload && typeof f.reload === 'function') f.reload();
+  if (!f.getAttribute('src')) { delete f.dataset.stale; f.setAttribute('src', src); }
+  else if ((reload || f.dataset.stale) && typeof f.reload === 'function') { delete f.dataset.stale; f.reload(); }
 }
+// Fly mode: no fetch per add while the drawer stays shut; openCart reloads a stale frame.
+function markCartStale() { const f = cartFrame(); if (f && f.getAttribute('src')) f.dataset.stale = '1'; }
 function openCart(trigger) {
   const d = drawer();
   if (!d || !window.Turbo || OPAQUE) return false;
   loadCart(false);
   return openDialog(d, trigger);
 }
+// The region inside the drawer is unheard while the dialog is shut; the page one is inert while it is open.
 function announce(text) {
-  const s = document.querySelector('[data-brisk-cart-status]');
+  const s = drawer()?.open ? drawer().querySelector(':scope > .brisk-drawer-body > [data-brisk-cart-status]') : document.querySelector('body > [data-brisk-page-status]');
   if (s) { s.textContent = ''; setTimeout(() => { s.textContent = text; }, 50); }
+}
+
+// Added without opening the drawer: the product picture flies to the cart icon, then the count bumps.
+// Returns false when the cart icon is out of view (header not sticky, page scrolled): the caller opens the drawer.
+function flyToCart(form) {
+  const done = () => showCount(readCount(), true);
+  const icon = [...document.querySelectorAll('body > #brisk-header [data-brisk-cart-open].brisk-cart-btn')].find((b) => b.getClientRects().length);
+  if (!icon) { done(); return true; }
+  const t = icon.getBoundingClientRect();
+  if (t.bottom <= 0 || t.top >= innerHeight) return false;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || typeof Element.prototype.animate !== 'function') { done(); return true; }
+  const card = form.closest('.brisk-card');
+  const img = card ? card.querySelector('img.rps-card-img')
+    : (form.closest('#brisk-buy, .brisk-sticky-buy') ? document.querySelector('main img[data-rps-main-image]') : null);
+  const src = img || card?.querySelector('.brisk-card-media') || null;
+  const s = src && src.getClientRects().length ? src.getBoundingClientRect() : null;
+  const box = s && s.width > 0 && s.bottom > 0 && s.top < innerHeight ? s : null;
+  const size = 56;
+  const from = box || { left: innerWidth / 2 - size / 2, top: innerHeight / 2 - size / 2, width: size, height: size };
+  const useImg = !!(box && img);
+  const ghost = document.createElement(useImg ? 'img' : 'span');
+  if (useImg) { ghost.src = img.currentSrc || img.src; ghost.alt = ''; }
+  ghost.className = 'brisk-fly';
+  ghost.setAttribute('aria-hidden', 'true');
+  Object.assign(ghost.style, { left: from.left + 'px', top: from.top + 'px', width: from.width + 'px', height: from.height + 'px' });
+  document.body.appendChild(ghost);
+  const end = 22 / Math.max(from.width, from.height, 22);
+  const dx = t.left + t.width / 2 - (from.left + from.width / 2);
+  const dy = t.top + t.height / 2 - (from.top + from.height / 2);
+  const a = ghost.animate([
+    { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+    { transform: 'translate(' + dx * 0.3 + 'px, ' + (dy * 0.3 - 32) + 'px) scale(' + Math.max(end, 0.45) + ')', opacity: 1, offset: 0.35 },
+    { transform: 'translate(' + dx + 'px, ' + dy + 'px) scale(' + end + ')', opacity: 0.4 }
+  ], { duration: 650, easing: 'cubic-bezier(0.4, 0, 0.2, 1)' });
+  let ended = false;
+  const finish = () => {
+    if (ended) return;
+    ended = true;
+    ghost.remove();
+    done();
+    icon.classList.remove('is-caught'); void icon.offsetWidth; icon.classList.add('is-caught');
+  };
+  a.onfinish = finish;
+  a.oncancel = finish;
+  return true;
 }
 
 function sameOrigin(u) {
@@ -85,6 +135,8 @@ async function addToCart(form, submitter) {
   const btns = [...form.querySelectorAll('button[type="submit"], button:not([type])'),
     ...(form.id ? document.querySelectorAll('button[form="' + CSS.escape(form.id) + '"]') : [])];
   const busy = (on) => btns.forEach((b) => { b.disabled = on; if (on) b.setAttribute('aria-busy', 'true'); else b.removeAttribute('aria-busy'); });
+  // Disabling the focused button drops focus to <body>: put it back when nothing else takes it.
+  const refocus = btns.includes(document.activeElement) ? document.activeElement : null;
   busy(true);
   let res;
   try {
@@ -107,9 +159,15 @@ async function addToCart(form, submitter) {
   busy(false);
   if (res.ok && url.searchParams.has('rps_added')) {
     try {
-      showCount(readCount(), true);
-      loadCart(true);
-      openCart(submitter || btns[0]);
+      resetQuantity(form); // first: nothing after it can skip the reset
+      const trigger = submitter || btns[0];
+      let opened = false;
+      if (drawer()?.hasAttribute('data-open-on-add') || !flyToCart(form)) {
+        loadCart(true);
+        showCount(readCount(), true);
+        opened = openCart(trigger);
+      } else markCartStale();
+      if (!opened && refocus && refocus.isConnected) refocus.focus({ preventScroll: true });
       announce(drawer()?.dataset.addedText || '');
     } catch (err) { /* added already; the badge or drawer just didn't update */ }
     return;
@@ -135,7 +193,8 @@ document.addEventListener('submit', (e) => {
     return;
   }
   // Author content can't opt a form into Turbo; Brisk's own cart template (inside the brisk-cart frame) can.
-  const ownCart = f.matches('form.rps-cart-form') && !!f.closest('turbo-frame#brisk-cart') && (f.closest('turbo-frame#brisk-cart') === cartFrame() || !!f.closest('.brisk-page-cart turbo-frame#brisk-cart[data-brisk-own]'));
+  const fr = f.closest('turbo-frame#brisk-cart');
+  const ownCart = f.matches('form.rps-cart-form') && !!f.closest('.rps-wrap.rps-cart') && !!fr && (fr === cartFrame() || isPageCartFrame(fr));
   if (OPAQUE || f.getAttribute('data-turbo') !== 'true' || (f.closest('.entry-content, #comments, .rps-product-short, body > dialog#brisk-cart-drawer') && !ownCart)) f.setAttribute('data-turbo', 'false');
 }, true);
 
@@ -152,6 +211,21 @@ document.addEventListener('click', (e) => {
   if (menu) { setMenu(menu.getAttribute('aria-expanded') !== 'true'); return; }
 
   const modified = e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
+
+  // Card photo or title tapped: name the card's photo box like the product page's main photo, so Turbo's view
+  // transition morphs one into the other. The box, not the img: it captures what is on screen (the hover photo, the
+  // placeholder). One name at a time (names must be unique); none for the product already open. No preventDefault.
+  const morph = t.closest('a[data-brisk-morph]');
+  const pid = morph ? morph.dataset.briskMorph || '' : '';
+  if (morph && !modified && /^\d{1,10}$/.test(pid)) {
+    document.querySelectorAll('a.brisk-card-img[data-brisk-morph]').forEach((a) => { a.style.viewTransitionName = ''; });
+    const box = morph.closest('.brisk-card')?.querySelector('a.brisk-card-img[data-brisk-morph]');
+    const open = document.querySelector('main [data-rps-main-image]');
+    if (box && !(open && open.style.viewTransitionName === 'brisk-p-' + pid)) {
+      box.style.viewTransitionName = 'brisk-p-' + pid;
+      box.style.viewTransitionClass = 'brisk-morph';
+    }
+  }
   const cartLink = t.closest('[data-brisk-cart-open]');
   if (cartLink && !modified && openCart(cartLink)) { e.preventDefault(); return; }
 
@@ -218,7 +292,7 @@ document.addEventListener('click', (e) => {
 document.addEventListener('focusin', (e) => {
   const n = document.getElementById('brisk-nav');
   if (!n || !n.classList.contains('is-open') || !(e.target instanceof Element) || e.target.closest('#brisk-nav, [data-brisk-menu]')) return;
-  // Only focus moving past the menu closes it (the logo sits between the button and the menu in the DOM).
+  // Only focus moving past the menu closes it; Shift+Tab back to the button or an earlier logo keeps it open.
   if (n.compareDocumentPosition(e.target) & Node.DOCUMENT_POSITION_FOLLOWING) setMenu(false);
 });
 
@@ -265,10 +339,44 @@ function syncStepper(box) {
 document.addEventListener('input', (e) => {
   const box = e.target instanceof Element ? e.target.closest('#brisk-buy [data-brisk-stepper]') : null;
   if (box) syncStepper(box);
+  if (e.target instanceof Element && e.target.matches('#brisk-buy [name="quantity"]')) updateBuyTotal(e.target.form);
+});
+document.addEventListener('change', (e) => {
+  if (e.target instanceof Element && e.target.matches('#brisk-buy [name="quantity"]')) updateBuyTotal(e.target.form);
 });
 
+// Add to cart button total: price x quantity, from the price in minor units (exact) and written like the store's
+// own price text. Only products whose page carries data-brisk-unit (RP Shop 0.24.8+); others keep the unit price.
+function updateBuyTotal(form) {
+  if (!form) return;
+  const q = form.querySelector('[name="quantity"]');
+  const hi = Math.min(99, Number(q && q.max) || 99);
+  const n = Math.min(hi, Math.max(1, parseInt(q ? q.value : '1', 10) || 1));
+  // The button's price and the phone sticky bar's price (outside the form; it submits the same form).
+  [form.querySelector('.brisk-buy-price[data-brisk-unit]'), document.querySelector('[data-brisk-sticky-buy] .brisk-sticky-price[data-brisk-unit]')].forEach((el) => {
+    if (!el) return;
+    const unit = parseInt(el.dataset.briskUnit, 10);
+    const dec = Math.min(4, Math.max(0, parseInt(el.dataset.briskDecimals, 10) || 0));
+    if (!(unit > 0)) return;
+    el.textContent = formatLike(el.dataset.briskUnitText, (unit * n) / Math.pow(10, dec), dec, el.dataset.briskThousand);
+  });
+}
+// After a successful add the quantity goes back to one (the stepper limits and the total follow).
+function resetQuantity(form) {
+  const q = form && form.querySelector('[name="quantity"]:not([type="hidden"])');
+  if (!q) return;
+  const first = q instanceof HTMLSelectElement ? (q.options[0] ? q.options[0].value : '1') : (q.min || '1');
+  if (q.value === first) return;
+  q.value = first;
+  q.dispatchEvent(new Event('input', { bubbles: true }));
+  q.dispatchEvent(new Event('change', { bubbles: true }));
+}
+
+// Crossing the 64rem breakpoint swaps the phone panel for the inline menu (or back): start closed. Bound once per load.
+matchMedia('(min-width: 64rem)').addEventListener?.('change', () => setMenu(false));
+
 document.addEventListener('keydown', (e) => {
-  if (e.key !== 'Escape') return;
+  if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return; // an open dialog handles its own Escape
   const nav = document.getElementById('brisk-nav');
   if (nav && nav.classList.contains('is-open')) { setMenu(false); document.querySelector('[data-brisk-menu]')?.focus(); }
 });
@@ -276,17 +384,19 @@ document.addEventListener('keydown', (e) => {
 /* ---------- Free-shipping progress (cart page and drawer) ---------- */
 // Reuse the store's own price text ("Rs 1,250.00", "12,50 €"): swap its number for the new amount, written
 // with the same decimal and thousands separators the store uses.
-function formatLike(sample, amount, decimals) {
+function formatLike(sample, amount, decimals, thousands) {
   const text = String(sample || '');
   const m = text.match(/\d(?:[\d.,'   ]*\d)?/);
   const run = m ? m[0] : '';
   const dec = decimals > 0 && run.length > decimals ? run.charAt(run.length - decimals - 1) : '.';
   // No separator in a short sample ("12,50"): use the usual partner of the decimal mark.
-  const thou = (run.slice(0, decimals > 0 ? run.length - decimals - 1 : run.length).match(/[^\d]/) || [dec === ',' ? '.' : ','])[0];
+  // The store's own separator when known (RP Shop price_thousand_sep, may be empty); else guess from the sample.
+  const thou = typeof thousands === 'string' ? thousands : (run.slice(0, decimals > 0 ? run.length - decimals - 1 : run.length).match(/[^\d]/) || [dec === ',' ? '.' : ','])[0];
   const fixed = amount.toFixed(decimals).split('.');
-  const whole = fixed[0].replace(/\B(?=(\d{3})+(?!\d))/g, thou);
+  // Replacer functions, not strings: a separator such as "$&" must stay literal text.
+  const whole = fixed[0].replace(/\B(?=(\d{3})+(?!\d))/g, () => thou);
   const num = decimals > 0 ? whole + (/\d/.test(dec) ? '.' : dec) + fixed[1] : whole;
-  return run ? text.replace(run, num) : num;
+  return run ? text.replace(run, () => num) : num;
 }
 function updateFreeShipping(scope) {
   const target = Number(document.body.dataset.briskFree || 0);
@@ -336,12 +446,20 @@ function watchStickyBuy() {
 /* ---------- Page lifecycle ---------- */
 // Links and elements in author content and comments never drive Turbo (no POST links, no streams, no frame jumps).
 // where: the content containers to tame inside scope; [''] = everything inside scope (the drawer's loaded frame).
+// The cart page's own frame (singular.html: main > .brisk-page-cart > .brisk-shop-content > frame). A look-alike
+// typed into page content sits inside another .entry-content, or inside the drawer's frame once loaded there, so it
+// never qualifies.
+function isPageCartFrame(fr) {
+  const box = fr.parentElement;
+  return fr.id === 'brisk-cart' && fr.hasAttribute('data-brisk-own') && !!box && box.matches('.brisk-page-cart > .brisk-shop-content')
+    && !box.closest('turbo-frame') && !box.parentElement.parentElement?.closest('.entry-content');
+}
 function tameContent(scope, where = ['.entry-content', '#comments', '.rps-product-short']) {
   scope.querySelectorAll(where.map((w) => w + ' turbo-stream').join(',')).forEach((s) => s.remove());
   scope.querySelectorAll(where.map((w) => w + ' [data-turbo-permanent]').join(',')).forEach((el) => el.removeAttribute('data-turbo-permanent'));
   // Frames in content never load anything (Brisk's own cart frame on the cart page excepted).
   scope.querySelectorAll(where.map((w) => w + ' turbo-frame').join(',')).forEach((fr) => {
-    if (fr.id === 'brisk-cart' && fr.hasAttribute('data-brisk-own') && fr.closest('.brisk-page-cart') && !fr.hasAttribute('src')) return;
+    if (isPageCartFrame(fr) && !fr.hasAttribute('src')) return;
     fr.removeAttribute('src'); fr.removeAttribute('target'); fr.setAttribute('disabled', '');
   });
   scope.querySelectorAll(where.map((w) => w + ' a').join(',')).forEach((a) => {
@@ -354,6 +472,7 @@ function tameContent(scope, where = ['.entry-content', '#comments', '.rps-produc
 
 function onPage() {
   document.querySelectorAll('#brisk-buy [data-brisk-stepper]').forEach(syncStepper);
+  updateBuyTotal(document.getElementById('brisk-buy')); // a restored page (Back) can keep an earlier quantity
   document.querySelectorAll(SORT_FORM + ' select').forEach((s) => { s.dataset.briskSent = s.value; });
   showCount(readCount(), false);
   updateFreeShipping(document);
@@ -381,6 +500,9 @@ document.addEventListener('turbo:before-cache', () => {
   setMenu(false);
   document.querySelectorAll('dialog[open]').forEach((d) => { if (!d.hasAttribute('data-turbo-permanent')) d.close(); });
   if (stickyObserver) { stickyObserver.disconnect(); stickyObserver = null; }
+  document.querySelectorAll('.brisk-fly').forEach((g) => g.remove());
+  // A swiped phone gallery goes back to its first (named) photo, so Back morphs from a photo that is in view.
+  document.querySelectorAll('.brisk-gallery-list').forEach((l) => { l.scrollLeft = 0; });
 });
 // Leaving the page from inside the drawer (product link, checkout) closes it.
 document.addEventListener('turbo:visit', () => { closeDialog(drawer()); setMenu(false); });

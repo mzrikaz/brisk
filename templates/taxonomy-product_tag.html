@@ -1,11 +1,12 @@
 {% extends "parts/base.html" %}
 {# Brisk product tag page (replaces RP Shop's; same `shop` data and catalog part). #}
 {% block main %}
+{%- set shop_link = options.shop_page.url if options.shop_page and options.shop_page.url else (shop_urls.shop if shop_urls and shop_urls.shop else "") -%}
 <div class="rps-catalog brisk-catalog">
   <header class="rps-catalog-head brisk-catalog-head">
     <nav class="brisk-crumbs" aria-label="{{ __("Breadcrumb") }}"><ol>
       <li><a href="{{ site.home }}">{{ __("Home") }}</a></li>
-      {% if options.shop_page and options.shop_page.url %}<li><a href="{{ options.shop_page.url }}">{{ options.shop_page.title or __("Shop") }}</a></li>{% endif %}
+      {% if shop_link %}<li><a href="{{ shop_link }}">{{ (options.shop_page.title if options.shop_page and options.shop_page.url else "") or __("Shop") }}</a></li>{% endif %}
       <li><span aria-current="page">{{ archive.name if archive else __("Products") }}</span></li>
     </ol></nav>
     <h1 class="rps-catalog-title">{{ archive.name if archive else __("Products") }}</h1>

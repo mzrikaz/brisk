@@ -2,8 +2,9 @@
 {#- Cart drawer: one dialog kept across Turbo visits (data-turbo-permanent). The frame loads the cart page
     (its <turbo-frame id="brisk-cart">, written around the Cart page content in templates/singular.html) when first opened.
     brisk.js tames the loaded content (turbo:before-frame-render) like any author content. -#}
-{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else shop.cart_url -%}
-<dialog id="brisk-cart-drawer" class="brisk-drawer" data-turbo-permanent aria-labelledby="brisk-cart-title" data-added-text="{{ __("The product was added to your cart.") }}">
+{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else (shop_urls.cart if shop_urls and shop_urls.cart else "")) -%}
+<p id="brisk-cart-live" class="brisk-sr" role="status" aria-live="polite" data-brisk-page-status data-turbo-permanent></p>
+<dialog id="brisk-cart-drawer" class="brisk-drawer" data-turbo-permanent aria-labelledby="brisk-cart-title" data-added-text="{{ __("The product was added to your cart.") }}"{% if options.cart_open_on_add %} data-open-on-add{% endif %}>
   <div class="brisk-drawer-head">
     <h2 id="brisk-cart-title">{{ __("Your cart") }}</h2>
     <button type="button" class="brisk-btn brisk-btn-ghost brisk-btn-icon" data-brisk-close aria-label="{{ __("Close cart") }}">{{ icons.icon("x") }}</button>
@@ -11,7 +12,7 @@
   <div class="brisk-drawer-body">
     <p class="brisk-sr" role="status" aria-live="polite" data-brisk-cart-status></p>
     <turbo-frame id="brisk-cart" data-src="{{ cart_url }}">
-      <p class="brisk-loading">{{ __("Loading your cart…") }}</p>
+      <p class="brisk-loading">{{ __("Loading your cart…") }} <a href="{{ cart_url }}" data-turbo="false">{{ __("Open the cart page") }}</a></p>
     </turbo-frame>
   </div>
 </dialog>

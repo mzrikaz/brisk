@@ -16,6 +16,9 @@
     "cart_page": {
       "page": "cart"
     },
+    "account_page": {
+      "page": "my-account"
+    },
     "announce_show": true,
     "announce_text": "A demo shop for the Brisk theme: sample products and drawings.",
     "trust_badges": [
@@ -35,16 +38,16 @@
       {
         "link": {
           "text": "All products",
-          "target": "post:15",
-          "url": "http://127.0.0.1:8080/shop/",
+          "target": "custom",
+          "url": "/shop/",
           "new_tab": false
         }
       },
       {
         "link": {
           "text": "Cart",
-          "target": "post:16",
-          "url": "http://127.0.0.1:8080/cart/",
+          "target": "custom",
+          "url": "/cart/",
           "new_tab": false
         }
       }
@@ -54,8 +57,8 @@
       {
         "link": {
           "text": "My account",
-          "target": "post:18",
-          "url": "http://127.0.0.1:8080/my-account/",
+          "target": "custom",
+          "url": "/my-account/",
           "new_tab": false
         }
       }
@@ -65,8 +68,8 @@
       {
         "link": {
           "text": "About this shop",
-          "target": "post:2",
-          "url": "http://127.0.0.1:8080/about/",
+          "target": "custom",
+          "url": "/about/",
           "new_tab": false
         }
       }
@@ -75,12 +78,17 @@
       {
         "link": {
           "text": "About this shop",
-          "target": "post:2",
-          "url": "http://127.0.0.1:8080/about/",
+          "target": "custom",
+          "url": "/about/",
           "new_tab": false
         }
       }
-    ]
+    ],
+    "look": "editorial",
+    "header_style": "centred",
+    "footer_style": "full",
+    "shop_layout": "grid",
+    "product_layout": "split"
   },
   "widgets": {
     "sidebar-1": [

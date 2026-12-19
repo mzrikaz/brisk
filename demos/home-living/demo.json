@@ -1,0 +1,103 @@
+{
+  "title": "Brisk home and living",
+  "description": "A furniture shop with the Natural look, the Grid-first home design, a three-column shop and split product pages. Six sample products in two categories, About page, menu and theme options. Photos from Unsplash (see PHOTO-CREDITS.md).",
+  "requires": [
+    "rp-shop"
+  ],
+  "front_page": "home",
+  "posts_page": "",
+  "menus": {
+    "primary": "Main navigation"
+  },
+  "options": {
+    "look": "natural",
+    "header_style": "left",
+    "footer_style": "full",
+    "shop_layout": "grid",
+    "product_layout": "split",
+    "grid_columns": "3",
+    "shop_page": {
+      "page": "shop"
+    },
+    "cart_page": {
+      "page": "cart"
+    },
+    "account_page": {
+      "page": "my-account"
+    },
+    "announce_show": true,
+    "announce_text": "A demo shop for the Brisk theme. Sample products, photos from Unsplash.",
+    "trust_badges": [
+      {
+        "icon": "truck",
+        "text": "Delivery costs shown before you pay"
+      },
+      {
+        "icon": "lock",
+        "text": "Secure checkout"
+      }
+    ],
+    "shipping_info": "Delivery options and their costs are shown at checkout, before you pay.\nLarge pieces are delivered to your room by appointment. This demo shop does not send orders.",
+    "returns_info": "This is a demo shop, so there are no returns.\nYour own returns policy goes here: how long customers have and how to send items back.",
+    "footer_text": "A demo furniture shop for Brisk, a RustPress theme. The products are samples; the photos come from Unsplash.",
+    "footer_col1_title": "Shop",
+    "footer_col1_links": [
+      {
+        "link": {
+          "text": "All furniture",
+          "target": "custom",
+          "url": "/shop/",
+          "new_tab": false
+        }
+      },
+      {
+        "link": {
+          "text": "Cart",
+          "target": "custom",
+          "url": "/cart/",
+          "new_tab": false
+        }
+      }
+    ],
+    "footer_col2_title": "Help",
+    "footer_col2_links": [
+      {
+        "link": {
+          "text": "My account",
+          "target": "custom",
+          "url": "/my-account/",
+          "new_tab": false
+        }
+      }
+    ],
+    "footer_col3_title": "About",
+    "footer_col3_links": [
+      {
+        "link": {
+          "text": "About this shop",
+          "target": "custom",
+          "url": "/about/",
+          "new_tab": false
+        }
+      }
+    ],
+    "checkout_links": [
+      {
+        "link": {
+          "text": "About this shop",
+          "target": "custom",
+          "url": "/about/",
+          "new_tab": false
+        }
+      }
+    ]
+  },
+  "widgets": {},
+  "settings": {
+    "blogname": "Brisk home",
+    "blogdescription": "Furniture for the rooms you live in",
+    "posts_per_page": "10",
+    "date_format": "F j, Y",
+    "time_format": "g:i a"
+  }
+}

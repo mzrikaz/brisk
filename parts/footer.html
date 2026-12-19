@@ -1,12 +1,50 @@
 {% import "parts/icons.html" as icons %}
 {% import "parts/links.html" as links %}
+{#- footer_style: full = sign-up band, about text, three link columns, base row. compact = one row (name, all links,
+    social) + base row. minimal = centred logo, one line of links, social, copyright. Compact and minimal reuse the
+    column links (titles dropped) and skip the sign-up band and about text. Lists print only links links.a() will
+    print, so a row with an empty, broken or unsafe link never leaves an empty nav or list behind. -#}
+{%- set footer_style = options.footer_style if options.footer_style in ["full", "compact", "minimal"] else "full" -%}
 {%- set cols = [
   [options.footer_col1_title, options.footer_col1_links],
   [options.footer_col2_title, options.footer_col2_links],
   [options.footer_col3_title, options.footer_col3_links]
 ] -%}
 {%- set social_names = {"instagram": "Instagram", "facebook": "Facebook", "youtube": "YouTube", "linkedin": "LinkedIn", "mail": __("Email")} -%}
-{% if options.newsletter_title %}
+{%- macro good(l) -%}{%- if l and l.url and not l.broken and links.ok(l.url) == "1" -%}1{%- endif -%}{%- endmacro -%}
+{%- set ns = namespace(links=0, social=0) -%}
+{%- for c in cols %}{% for l in (c[1] or []) %}{% if good(l.link) == "1" %}{% set ns.links = ns.links + 1 %}{% endif %}{% endfor %}{% endfor -%}
+{%- for s in (options.social_links or []) %}{% if good(s.link) == "1" %}{% set ns.social = ns.social + 1 %}{% endif %}{% endfor -%}
+{%- macro social() -%}
+{% if ns.social %}
+<ul class="brisk-social">
+  {% for s in options.social_links %}
+  {% set label = social_names[s.network] if s.network in social_names else (s.link.text if s.link and s.link.text else __("Profile")) %}
+  {% if good(s.link) == "1" %}<li>{% call links.a(s.link, "", label) %}{{ icons.icon(s.network if s.network in social_names else "globe", 20) }}{% endcall %}</li>{% endif %}
+  {% endfor %}
+</ul>
+{% endif %}
+{%- endmacro -%}
+{%- macro all_links() -%}
+{% if ns.links %}
+<nav class="brisk-footer-links" aria-label="{{ __("Footer links") }}">
+  <ul>
+    {% for c in cols %}{% for l in (c[1] or []) %}{% if good(l.link) == "1" %}<li>{{ links.a(l.link) }}</li>{% endif %}{% endfor %}{% endfor %}
+  </ul>
+</nav>
+{% endif %}
+{%- endmacro -%}
+{%- macro base() -%}
+<div class="brisk-footer-base">
+  <p>{% if options.footer_copyright %}{{ options.footer_copyright }}{% else %}© {{ year }} {{ site.name }}{% endif %}</p>
+  {% if options.payment_methods %}
+  <ul class="brisk-pay" aria-label="{{ __("Payment methods we accept") }}">
+    {% for m in options.payment_methods %}{% if m.name %}<li>{{ m.name }}</li>{% endif %}{% endfor %}
+  </ul>
+  {% endif %}
+</div>
+{%- endmacro -%}
+{% if footer_style == "full" and options.newsletter_title %}
 <section class="brisk-signup" aria-labelledby="brisk-signup-title">
   <div class="brisk-wrap brisk-signup-row">
     <div>
@@ -17,39 +55,50 @@
   </div>
 </section>
 {% endif %}
-<footer class="brisk-footer">
+<footer class="brisk-footer brisk-footer-{{ footer_style }}">
   <div class="brisk-wrap">
+    {% if footer_style == "full" %}
     <div class="brisk-footer-grid">
       <div class="brisk-footer-brand">
         <p class="brisk-footer-name">{{ site.name }}</p>
         {% if options.footer_text %}<p>{{ options.footer_text }}</p>{% elif site.description %}<p>{{ site.description }}</p>{% endif %}
-        {% if options.social_links %}
-        <ul class="brisk-social">
-          {% for s in options.social_links %}
-          {% set label = social_names[s.network] if s.network in social_names else (s.link.text if s.link and s.link.text else __("Profile")) %}
-          {% if s.link and s.link.url %}<li>{% call links.a(s.link, "", label) %}{{ icons.icon(s.network if s.network in social_names else "globe", 20) }}{% endcall %}</li>{% endif %}
-          {% endfor %}
-        </ul>
-        {% endif %}
+        {{ social() }}
       </div>
       {% for c in cols %}
-      {% if c[1] %}
-      <nav aria-label="{{ c[0] or __("Footer links") }}">
+      {% set col = loop.index %}
+      {% set cn = namespace(n=0) %}
+      {% for l in (c[1] or []) %}{% if good(l.link) == "1" %}{% set cn.n = cn.n + 1 %}{% endif %}{% endfor %}
+      {% if cn.n %}
+      {#- Untitled columns get a numbered name, so screen readers don't hear three identical landmarks. -#}
+      <nav aria-label="{{ c[0] or __("Footer links") ~ " " ~ col }}">
         {% if c[0] %}<h2>{{ c[0] }}</h2>{% endif %}
         <ul>
-          {% for l in c[1] %}{% if l.link and l.link.url %}<li>{{ links.a(l.link) }}</li>{% endif %}{% endfor %}
+          {% for l in c[1] %}{% if good(l.link) == "1" %}<li>{{ links.a(l.link) }}</li>{% endif %}{% endfor %}
         </ul>
       </nav>
       {% endif %}
       {% endfor %}
     </div>
-    <div class="brisk-footer-base">
-      <p>{% if options.footer_copyright %}{{ options.footer_copyright }}{% else %}© {{ year }} {{ site.name }}{% endif %}</p>
-      {% if options.payment_methods %}
-      <ul class="brisk-pay" aria-label="{{ __("Payment methods we accept") }}">
-        {% for m in options.payment_methods %}{% if m.name %}<li>{{ m.name }}</li>{% endif %}{% endfor %}
-      </ul>
-      {% endif %}
+    {{ base() }}
+    {% elif footer_style == "compact" %}
+    <div class="brisk-footer-row">
+      <p class="brisk-footer-name">{{ site.name }}</p>
+      {{ all_links() }}
+      {{ social() }}
     </div>
+    {{ base() }}
+    {% else %}
+    <div class="brisk-footer-center">
+      <a href="{{ site.home }}" rel="home" class="brisk-footer-logo">
+        {%- if site.logo -%}
+        <img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}"{% if site.logo.width and site.logo.height %} width="{{ site.logo.width }}" height="{{ site.logo.height }}"{% endif %} loading="lazy" decoding="async"{% if options.logo_dark %} class="brisk-logo-light"{% endif %}>
+        {%- if options.logo_dark %}<img src="{{ options.logo_dark.url }}" alt="{{ site.logo.alt or site.name }}"{% if options.logo_dark.width and options.logo_dark.height %} width="{{ options.logo_dark.width }}" height="{{ options.logo_dark.height }}"{% endif %} loading="lazy" decoding="async" class="brisk-logo-dark">{% endif -%}
+        {%- else -%}{{ site.name }}{%- endif -%}
+      </a>
+      {{ all_links() }}
+      {{ social() }}
+      {{ base() }}
+    </div>
+    {% endif %}
   </div>
 </footer>

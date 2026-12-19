@@ -1,5 +1,6 @@
 {% extends "parts/base.html" %}
 {% block main %}
+{%- set shop_link = options.shop_page.url if options.shop_page and options.shop_page.url else (shop_urls.shop if shop_urls and shop_urls.shop else "") -%}
 <div class="brisk-wrap">
   <header class="brisk-page-head">
     <h1>{% if search_query %}{{ __("Results for “%s”", search_query) }}{% else %}{{ __("Search") }}{% endif %}</h1>
@@ -9,8 +10,8 @@
       <input id="brisk-s" class="brisk-input" type="search" name="s" value="{{ search_query }}" maxlength="100">
       <button type="submit" class="brisk-btn brisk-btn-primary">{{ __("Search") }}</button>
     </form>
-    {% if options.shop_page and options.shop_page.url and search_query %}
-    <p class="mt-4"><a href="{{ options.shop_page.url }}{{ "&" if "?" in options.shop_page.url else "?" }}q={{ search_query|urlencode }}" class="font-semibold">{{ __("Search products for “%s”", search_query) }}</a></p>
+    {% if shop_link and search_query %}
+    <p class="mt-4"><a href="{{ shop_link }}{{ "&" if "?" in shop_link else "?" }}q={{ search_query|urlencode }}" class="font-semibold">{{ __("Search products for “%s”", search_query) }}</a></p>
     {% endif %}
   </header>
   {% include "parts/post-list.html" %}

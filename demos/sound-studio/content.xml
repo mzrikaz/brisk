@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- A RustPress theme demo (WordPress eXtended RSS). Imported with Appearance › Demos. Photos: Unsplash License, see PHOTO-CREDITS.md. -->
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>http://127.0.0.1:8080</wp:base_site_url>
+<wp:base_blog_url>http://127.0.0.1:8080</wp:base_blog_url>
+<wp:term><wp:term_id>2101</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[wireless]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Wireless]]></wp:term_name></wp:term>
+<wp:term><wp:term_id>2102</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[wired]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Wired]]></wp:term_name></wp:term>
+<item>
+<title>Desk with electronics</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1698663371785-677d13f21570.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1698663371785-677d13f21570.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Adrian Regeci on Unsplash]]></excerpt:encoded>
+<wp:post_id>48</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1698663371785-677d13f21570]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1698663371785-677d13f21570.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A camera, keyboard, mouse and other electronics on a desk]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Headphones close-up</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1658927420074-85930da203ec.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1658927420074-85930da203ec.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Ritupon Baishya on Unsplash]]></excerpt:encoded>
+<wp:post_id>49</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1658927420074-85930da203ec]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1658927420074-85930da203ec.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A close-up of black headphones]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Studio headphones</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1616750819287-955503f65d42.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1616750819287-955503f65d42.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Birgith Roosipuu on Unsplash]]></excerpt:encoded>
+<wp:post_id>50</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1616750819287-955503f65d42]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1616750819287-955503f65d42.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Black and silver headphones on a white surface]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless headphones, rose</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1613040809024-b4ef7ba99bc3.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1613040809024-b4ef7ba99bc3.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Ervo Rocks on Unsplash]]></excerpt:encoded>
+<wp:post_id>51</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1613040809024-b4ef7ba99bc3]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1613040809024-b4ef7ba99bc3.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Pink and white wireless headphones]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless headphones, red</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1614149162883-504ce4d13909.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1614149162883-504ce4d13909.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Silivan Munguarakarama on Unsplash]]></excerpt:encoded>
+<wp:post_id>52</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1614149162883-504ce4d13909]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1614149162883-504ce4d13909.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Black and red wireless headphones]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Corded headphones</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1533379007656-3a10925da2e2.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1533379007656-3a10925da2e2.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Ales Nesetril on Unsplash]]></excerpt:encoded>
+<wp:post_id>53</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1533379007656-3a10925da2e2]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1533379007656-3a10925da2e2.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Black corded headphones on a white wooden table]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Everyday headphones, white</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1638803782506-d975a6809f43.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1638803782506-d975a6809f43.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Stefan Riedl on Unsplash]]></excerpt:encoded>
+<wp:post_id>54</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1638803782506-d975a6809f43]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1638803782506-d975a6809f43.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A pair of white headphones on a white surface]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Monitor headphones</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960894-bed9218acd39.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960894-bed9218acd39.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: YearOne on Unsplash]]></excerpt:encoded>
+<wp:post_id>55</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1624978960894-bed9218acd39]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960894-bed9218acd39.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A pair of headphones on a black surface]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Monitor headphones, detail</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960600-7038b0d44d32.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960600-7038b0d44d32.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: YearOne on Unsplash]]></excerpt:encoded>
+<wp:post_id>56</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1624978960600-7038b0d44d32]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1624978960600-7038b0d44d32.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A close-up of the headphones' ear cup and headband]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Monitor headphones, cable</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612858249937-1cc0852093dd.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612858249937-1cc0852093dd.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: YearOne on Unsplash]]></excerpt:encoded>
+<wp:post_id>57</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1612858249937-1cc0852093dd]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612858249937-1cc0852093dd.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Black corded headphones with a blue cable]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Monitor Headphones</title>
+<link>http://127.0.0.1:8080/product/monitor-headphones/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2016</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Closed-back monitor headphones with a detachable blue cable and soft protein-leather ear cushions.</p>
+<p>A flat, detailed sound for mixing, editing and long listening at a desk.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Closed-back monitor headphones with a detachable cable.]]></excerpt:encoded>
+<wp:post_id>2016</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:50]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:50]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:50]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:50]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[monitor-headphones]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wired"><![CDATA[Wired]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-MONITOR]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[229.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[229.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[55]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_product_image_gallery]]></wp:meta_key><wp:meta_value><![CDATA[56,57]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Studio Headphones</title>
+<link>http://127.0.0.1:8080/product/studio-headphones/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2011</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Black and silver over-ear headphones with an adjustable steel headband.</p>
+<p>A coiled cable that stretches from desk to mixer, and a 6.3 mm adapter in the box.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Black and silver over-ear headphones with a steel headband.]]></excerpt:encoded>
+<wp:post_id>2011</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:40]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:40]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:40]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:40]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[studio-headphones]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wired"><![CDATA[Wired]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-STUDIO]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[189.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[189.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[50]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless Headphones, Rose</title>
+<link>http://127.0.0.1:8080/product/wireless-headphones-rose/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2012</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Light wireless headphones in rose and white that fold flat into a soft pouch.</p>
+<p>Up to 30 hours of listening on a charge, with a USB-C cable included.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Light wireless headphones in rose and white.]]></excerpt:encoded>
+<wp:post_id>2012</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:30]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:30]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:30]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:30]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[wireless-headphones-rose]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wireless"><![CDATA[Wireless]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-WL-ROSE]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[149.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[119.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[119.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[51]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Wireless Headphones, Red</title>
+<link>http://127.0.0.1:8080/product/wireless-headphones-red/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2013</guid>
+<description></description>
+<content:encoded><![CDATA[<p>The same light wireless headphones in black with red ear cushions.</p>
+<p>Up to 30 hours of listening on a charge, with a USB-C cable included.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Light wireless headphones in black and red.]]></excerpt:encoded>
+<wp:post_id>2013</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:20]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:20]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:20]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:20]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[wireless-headphones-red]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wireless"><![CDATA[Wireless]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-WL-RED]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[149.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[149.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[52]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Corded Headphones</title>
+<link>http://127.0.0.1:8080/product/corded-headphones/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2014</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Simple corded headphones with a 3.5 mm plug: nothing to charge, nothing to pair.</p>
+<p>Light enough to wear all day.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Simple corded headphones with a 3.5 mm plug.]]></excerpt:encoded>
+<wp:post_id>2014</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:10]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:10]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:10]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:10]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[corded-headphones]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wired"><![CDATA[Wired]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-CORDED]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[79.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[79.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[53]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Everyday Headphones, White</title>
+<link>http://127.0.0.1:8080/product/everyday-headphones-white/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2015</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Soft white wireless headphones for the commute, with quick charging over USB-C.</p>
+<p>Ten minutes of charging gives about three hours of listening.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Soft white wireless headphones for the commute.]]></excerpt:encoded>
+<wp:post_id>2015</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[everyday-headphones-white]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="wireless"><![CDATA[Wireless]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-WL-WHITE]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[99.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[99.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[outofstock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[54]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Home</title>
+<link>http://127.0.0.1:8080/</link>
+<pubDate>Sat, 19 Dec 2026 08:32:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=2001</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"align":"wide","className":"brisk-intro brisk-intro-center"} -->
+<div class="wp-block-group alignwide brisk-intro brisk-intro-center"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">Sound studio</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Headphones for long listening</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wired and wireless headphones, chosen for comfort and honest sound. This shop is a demo of the Brisk theme.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/shop/">Shop headphones</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-featured"} -->
+<div class="wp-block-group alignwide brisk-featured"><!-- wp:group {"className":"brisk-section-head","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<div class="wp-block-group brisk-section-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">Featured</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="/shop/">Shop all</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":55,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1624978960894-bed9218acd39.webp" alt="A pair of headphones on a black surface" class="wp-image-55"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/monitor-headphones/">Monitor Headphones</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Closed-back, detachable cable</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":50,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1616750819287-955503f65d42.webp" alt="Black and silver headphones on a white surface" class="wp-image-50"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/studio-headphones/">Studio Headphones</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Steel headband, coiled cable</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":51,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1613040809024-b4ef7ba99bc3.webp" alt="Pink and white wireless headphones" class="wp-image-51"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/wireless-headphones-rose/">Wireless Headphones, Rose</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wireless, folds flat</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":53,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1533379007656-3a10925da2e2.webp" alt="Black corded headphones on a white wooden table" class="wp-image-53"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/corded-headphones/">Corded Headphones</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Nothing to charge or pair</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-split"} -->
+<div class="wp-block-group alignwide brisk-split"><!-- wp:media-text {"mediaId":49,"mediaLink":"","mediaType":"image","verticalAlignment":"center"} -->
+<div class="wp-block-media-text is-stacked-on-mobile is-vertically-aligned-center"><figure class="wp-block-media-text__media"><img src="/rp-content/uploads/2026/12/photo-1658927420074-85930da203ec.webp" alt="A close-up of black headphones" class="wp-image-49 size-full"/></figure><div class="wp-block-media-text__content"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The Modern look</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>This demo uses Brisk's Modern look: white pages, bold headings, square corners and a vivid accent. The shop uses the Compact layout and product pages show every photo in a large grid.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/about/">Read more</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:media-text --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-benefits"} -->
+<div class="wp-block-group alignwide brisk-benefits"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"className":"is-icon-truck"} -->
+<div class="wp-block-column is-icon-truck"><!-- wp:heading -->
+<h2 class="wp-block-heading">Delivery</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Costs are shown at checkout, before you pay.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"is-icon-return"} -->
+<div class="wp-block-column is-icon-return"><!-- wp:heading -->
+<h2 class="wp-block-heading">Returns</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Your return window and how it works go here.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"is-icon-shield"} -->
+<div class="wp-block-column is-icon-shield"><!-- wp:heading -->
+<h2 class="wp-block-heading">Payment</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The payment methods you accept.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"is-icon-chat"} -->
+<div class="wp-block-column is-icon-chat"><!-- wp:heading -->
+<h2 class="wp-block-heading">Help</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>How customers reach you with questions.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>2001</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:32:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:32:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[home]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/about/</link>
+<pubDate>Sat, 19 Dec 2026 08:32:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=2006</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is a demo shop for Brisk, a RustPress theme for stores that run RP Shop. It shows a headphone shop with the Modern look, the Compact shop layout and the Gallery grid product page.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The products are samples. The photos come from Unsplash and are credited in the theme's PHOTO-CREDITS.md file.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Make it yours</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Replace this text with your own story in the block editor.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Add your products and photos in Shop › Products. Give a product several photos to fill the gallery grid.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pick the look, colours and layouts in Appearance › Theme Options.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:image {"id":48,"sizeSlug":"large","linkDestination":"none","align":"wide"} -->
+<figure class="wp-block-image alignwide size-large"><img src="/rp-content/uploads/2026/12/photo-1698663371785-677d13f21570.webp" alt="A camera, keyboard, mouse and other electronics on a desk" class="wp-image-48"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>2006</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:32:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:32:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Shop</title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=2021</link>
+<pubDate>Sat, 19 Dec 2026 08:33:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2021</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>2021</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:33:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:33:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[shop-menu-item]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[2021]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/shop/]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=2022</link>
+<pubDate>Sat, 19 Dec 2026 08:33:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=2022</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>2022</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:33:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:33:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about-menu-item]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[2006]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

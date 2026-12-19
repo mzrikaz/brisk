@@ -1,0 +1,112 @@
+/* Layout and look variations (Theme Options): html classes brisk-shop-*, brisk-product-*, brisk-look-* from
+   parts/base.html. Same markup, arranged differently. Not in a layer: it must follow shop.css (also unlayered).
+   Defaults (brisk-shop-grid, brisk-product-split) need no rules here. */
+
+/* ---------- Shop: Editorial list ---------- */
+.brisk-shop-list .rps-catalog .rps-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
+/* The sort bar above already ends with a hairline: the first item starts without one. */
+.brisk-shop-list .rps-catalog .brisk-card { padding-block: 1.5rem; border-bottom: 1px solid var(--color-line); }
+.brisk-shop-list .rps-catalog .brisk-card .brisk-quick { opacity: 1; transform: none; }
+.brisk-shop-list .rps-catalog .brisk-card-media { aspect-ratio: 4 / 3; }
+@media (min-width: 40rem) {
+  /* Rows: spacer, name, stars, price, spacer, so the details sit beside the image's middle. */
+  .brisk-shop-list .rps-catalog .brisk-card { grid-template-columns: min(26rem, 42%) minmax(0, 1fr); grid-template-rows: 1fr auto auto auto 1fr; column-gap: clamp(1.5rem, 4vw, 4rem); row-gap: 0.5rem; }
+  .brisk-shop-list .rps-catalog .brisk-card-media { grid-column: 1; grid-row: 1 / -1; margin: 0; aspect-ratio: 4 / 3; }
+  .brisk-shop-list .rps-catalog .brisk-card > :not(.brisk-card-media) { grid-column: 2; }
+  .brisk-shop-list .rps-catalog .rps-card-title { grid-row: 2; }
+  .brisk-shop-list .rps-catalog .rps-card-rating { grid-row: 3; }
+  .brisk-shop-list .rps-catalog .rps-card-price { grid-row: 4; }
+  .brisk-shop-list .rps-catalog .rps-card-title { font-family: var(--b-font-head); font-size: var(--text-3xl); font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; }
+  .brisk-shop-list .rps-catalog .rps-card-price { font-size: var(--text-lg); }
+}
+
+/* ---------- Shop: Compact (denser grid; categories and sort in a side column when there are categories) ---------- */
+.brisk-shop-compact .rps-catalog .rps-grid { gap: 2rem 0.75rem; }
+.brisk-shop-compact .rps-catalog .rps-card-title { font-size: var(--text-sm); }
+.brisk-shop-compact .rps-catalog .brisk-card-media { aspect-ratio: 1; margin-bottom: 0.5rem; }
+@media (min-width: 64rem) {
+  /* Denser than Grid, unless the owner picked "Products per row" (brisk-cols-*): theirs wins. */
+  :root:not([class*="brisk-cols-"]).brisk-shop-compact .rps-catalog:not(:has(.brisk-chips)) .rps-grid { --rps-cols: 5 !important; }
+  .brisk-shop-compact .rps-catalog:has(.brisk-chips) { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: clamp(2rem, 4vw, 3.5rem); align-items: start; }
+  .brisk-shop-compact .rps-catalog:has(.brisk-chips) > * { grid-column: 2; }
+  .brisk-shop-compact .rps-catalog:has(.brisk-chips) > .brisk-catalog-head { grid-column: 1 / -1; }
+  .brisk-shop-compact .rps-catalog:has(.brisk-chips) > .brisk-chips { grid-column: 1; grid-row: 2 / span 4; position: sticky; top: calc(var(--wp-admin--admin-bar--height, 0px) + var(--b-header-h) + 1.5rem); margin: 0; }
+  .brisk-shop-compact .brisk-chips ul { flex-direction: column; gap: 0; overflow: visible; border-top: 1px solid var(--color-line); }
+  .brisk-shop-compact .brisk-chips a { justify-content: space-between; width: 100%; padding-inline: 0; border: 0; border-bottom: 1px solid var(--color-line); border-radius: 0; }
+  .brisk-shop-compact .brisk-chips a:hover { color: var(--color-accent); }
+  :root:not([class*="brisk-cols-"]).brisk-shop-compact .rps-catalog:has(.brisk-chips) .rps-grid { --rps-cols: 4 !important; }
+}
+
+/* ---------- Product: Stacked (wide gallery row on top, details below in two columns) ---------- */
+@media (min-width: 64rem) {
+  .brisk-product-stacked .brisk-product-top { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
+  .brisk.brisk-product-stacked .rps-product-media { position: static; }
+  .brisk-product-stacked .brisk-gallery-list { grid-auto-flow: column; grid-auto-columns: min(38rem, 60%); gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 0.5rem; }
+  /* A visible scrollbar is the cue that more photos sit to the side (shop.css hides it for phones). */
+  .brisk-product-stacked .brisk-gallery-list::-webkit-scrollbar { display: block; height: 6px; }
+  .brisk-product-stacked .brisk-gallery-list::-webkit-scrollbar-thumb { background: var(--color-line); border-radius: 3px; }
+  /* One photo: a wide frame, the whole photo shown on the soft background (no heavy crop of square photos). */
+  .brisk-product-stacked .brisk-gallery > .brisk-gallery-item img { aspect-ratio: 16 / 9; object-fit: contain; }
+  .brisk-product-stacked .brisk-gallery-count { display: block; }
+  /* Row gap 0 + margins: the panels span many rows, so a row gap would leave blank space in the left column. */
+  .brisk-product-stacked .brisk-summary-inner { position: static; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(3rem, 6vw, 6rem); row-gap: 0; align-items: start; padding-top: 0; }
+  .brisk-product-stacked .brisk-summary-inner > * { grid-column: 1; }
+  .brisk-product-stacked .brisk-summary-inner > * + :not(.brisk-panels) { margin-top: 1.25rem; }
+  .brisk-product-stacked .brisk-summary-inner > .brisk-panels { grid-column: 2; grid-row: 1 / span 12; margin-top: 0; }
+}
+
+/* ---------- Product: Gallery grid (large image grid, narrow sticky buy column) ---------- */
+@media (min-width: 64rem) {
+  .brisk-product-gallery .brisk-product-top { grid-template-columns: minmax(0, 2.1fr) minmax(20rem, 1fr); gap: clamp(2rem, 4vw, 4rem); }
+  .brisk-product-gallery .brisk-gallery-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .brisk-product-gallery .brisk-gallery-list > .brisk-gallery-item:first-child { grid-column: 1 / -1; }
+  .brisk-product-gallery .brisk-gallery-list > .brisk-gallery-item:first-child img { aspect-ratio: 4 / 3; }
+  .brisk-product-gallery .brisk-gallery > .brisk-gallery-item img { aspect-ratio: 4 / 3; object-fit: contain; }
+  .brisk-product-gallery .rps-product-title { font-size: var(--text-3xl); }
+}
+
+/* ---------- Header styles (option header_style: html.brisk-header-*). Centred is the base in components.css. ---------- */
+.brisk-nav-label { display: none; }
+.brisk-header-left .brisk-header-row, .brisk-header-minimal .brisk-header-row { grid-template-columns: minmax(0, auto) 1fr auto; }
+.brisk-header-left .brisk-header .brisk-logo, .brisk-header-minimal .brisk-header .brisk-logo { justify-content: flex-start; text-align: start; }
+/* The menu button sits beside the tools on the right; the open panel still spans the header (top: 100%). */
+.brisk-header-left .brisk-header-start, .brisk-header-minimal .brisk-header-start { justify-content: flex-end; }
+.brisk-header-left .brisk-nav-toggle, .brisk-header-minimal .brisk-nav-toggle { margin-inline-start: 0; }
+@media (min-width: 64rem) {
+  .brisk-header-left .brisk-header-row { gap: 2rem; }
+  .brisk-header-left .brisk-header-start { justify-content: flex-start; }
+  .brisk-header-left .brisk-nav { margin-inline-start: 0; }
+
+  /* Minimal: the menu stays behind its button, now with a visible label; the open panel lines up with the page frame. */
+  html.js.brisk-header-minimal .brisk-nav-toggle { display: inline-flex; width: auto; gap: 0.5rem; padding-inline: 0.75rem; border-radius: var(--radius-control); }
+  .brisk-header-minimal .brisk-nav-label { display: inline; font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.04em; }
+  html.js.brisk-header-minimal .brisk-nav:not(.is-open) { display: none; }
+  .brisk-header-minimal .brisk-nav.is-open { margin-inline-start: 0; }
+  .brisk-header-minimal .brisk-nav.is-open > ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); column-gap: 3rem; width: min(var(--b-frame), 100%); margin-inline: auto; }
+  .brisk-header-minimal .brisk-nav.is-open > ul > li > a::after { content: none; }
+  .brisk-header-minimal .brisk-nav.is-open .sub-menu { position: static; min-width: 0; padding: 0; padding-inline-start: 1rem; background: none; border: 0; box-shadow: none; opacity: 1; visibility: visible; transform: none; }
+}
+
+/* ---------- Footer styles (option footer_style: .brisk-footer-*). Full is the base in components.css. ---------- */
+.brisk-footer-links ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.brisk-footer-compact, .brisk-footer-minimal { padding-block: clamp(2rem, 5vw, 3rem) 1.5rem; }
+.brisk-footer-compact .brisk-footer-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2.5rem; }
+.brisk-footer-compact .brisk-footer-name { margin: 0; font-size: var(--text-xl); }
+.brisk-footer-compact .brisk-footer-links { flex: 1 1 auto; }
+.brisk-footer-compact .brisk-social { margin: 0; margin-inline-end: -0.625rem; }
+.brisk-footer-compact .brisk-footer-base { margin-top: 1.5rem; }
+.brisk-footer-center { display: grid; justify-items: center; gap: 1rem; text-align: center; }
+.brisk-footer-logo { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--b-font-head); font-size: var(--text-2xl); font-weight: 500; color: var(--color-ink); text-decoration: none; overflow-wrap: anywhere; }
+.brisk-footer-logo img { height: 2rem; width: auto; }
+.brisk-footer-minimal .brisk-footer-links ul { justify-content: center; }
+.brisk-footer-minimal .brisk-social { justify-content: center; margin: 0; }
+.brisk-footer-minimal .brisk-footer-base { justify-content: center; flex-direction: column; gap: 0.75rem; width: 100%; margin-top: 0.5rem; }
+
+/* ---------- Looks: small touches beyond colours, fonts and corners ---------- */
+.brisk-look-modern .brisk-logo { font-weight: 700; letter-spacing: -0.03em; }
+.brisk-look-modern .brisk-announce { background: var(--color-accent); color: var(--color-accent-ink); }
+.brisk.brisk-look-modern .brisk-card .rps-badge:not(.brisk-badge-out) { background: var(--color-accent); color: var(--color-accent-ink); }
+.brisk-look-modern .brisk-eyebrow, .brisk-look-modern .brisk-crumbs ol { letter-spacing: 0.14em; }
+.brisk-look-natural .brisk-logo { font-weight: 600; letter-spacing: -0.01em; }
+.brisk-look-natural .brisk-btn:not(.brisk-btn-icon), .brisk.brisk-look-natural .rps-button, .brisk-look-natural .brisk-quick, .brisk-look-natural .wp-block-button__link { border-radius: 999px; }
+.brisk-look-natural .brisk-announce { background: var(--color-accent); color: var(--color-accent-ink); }

@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- A RustPress theme demo (WordPress eXtended RSS). Imported with Appearance › Demos. Photos: Unsplash License, see PHOTO-CREDITS.md. -->
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>http://127.0.0.1:8080</wp:base_site_url>
+<wp:base_blog_url>http://127.0.0.1:8080</wp:base_blog_url>
+<wp:term><wp:term_id>3101</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[writing]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Writing]]></wp:term_name></wp:term>
+<wp:term><wp:term_id>3102</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[craft]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Craft]]></wp:term_name></wp:term>
+<item>
+<title>Pens and art supplies on shelves</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878488110-a1da46f5dc5b.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878488110-a1da46f5dc5b.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Caroline on Unsplash]]></excerpt:encoded>
+<wp:post_id>58</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1774878488110-a1da46f5dc5b]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878488110-a1da46f5dc5b.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Colourful pens and art supplies displayed on shop shelves]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Rows of pens and pencils</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878520736-6cacbcce1b7b.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878520736-6cacbcce1b7b.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Caroline on Unsplash]]></excerpt:encoded>
+<wp:post_id>59</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1774878520736-6cacbcce1b7b]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1774878520736-6cacbcce1b7b.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Rows of colourful pens and pencils neatly arranged on display]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Coloured pencils</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1568871391149-449702439177.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1568871391149-449702439177.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: LumenSoft Technologies on Unsplash]]></excerpt:encoded>
+<wp:post_id>60</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1568871391149-449702439177]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1568871391149-449702439177.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A set of coloured pencils in many shades]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pen and paper case</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1456735190827-d1262f71b8a3.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1456735190827-d1262f71b8a3.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Tim Gouw on Unsplash]]></excerpt:encoded>
+<wp:post_id>61</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1456735190827-d1262f71b8a3]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1456735190827-d1262f71b8a3.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Pens and coloured papers in an organiser case]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pocket notebook</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1512279093314-5926a353720c.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1512279093314-5926a353720c.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Jess Bailey on Unsplash]]></excerpt:encoded>
+<wp:post_id>62</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1512279093314-5926a353720c]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1512279093314-5926a353720c.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Ballpoint pens on a pink notebook]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Craft scissors</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1600926565634-ff972dfb33a3.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1600926565634-ff972dfb33a3.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Markus Spiske on Unsplash]]></excerpt:encoded>
+<wp:post_id>63</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1600926565634-ff972dfb33a3]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1600926565634-ff972dfb33a3.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Yellow and orange scissors on a wooden box]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pencil cup</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1562247527-8b6db642ee3b.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1562247527-8b6db642ee3b.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Giovanna Gomes on Unsplash]]></excerpt:encoded>
+<wp:post_id>64</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1562247527-8b6db642ee3b]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1562247527-8b6db642ee3b.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Coloured wooden pencils in a black mesh pencil cup]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Greeting card</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612599316791-451087c7fe15.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612599316791-451087c7fe15.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Yellow Cactus on Unsplash]]></excerpt:encoded>
+<wp:post_id>65</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1612599316791-451087c7fe15]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1612599316791-451087c7fe15.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A greeting card on white and red fabric]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Letter paper</title>
+<link>http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1631173716529-fd1696a807b0.webp</link>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1631173716529-fd1696a807b0.webp</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Photo: Artboard Studio on Unsplash]]></excerpt:encoded>
+<wp:post_id>66</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-1631173716529-fd1696a807b0]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[http://127.0.0.1:8080/rp-content/uploads/2026/12/photo-1631173716529-fd1696a807b0.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Sheets of white letter paper beside a magnifying glass]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Coloured Pencil Set</title>
+<link>http://127.0.0.1:8080/product/coloured-pencil-set/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3011</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Twenty-four coloured pencils with soft, blendable cores in a card sleeve.</p>
+<p>Good for sketching, colouring and marking up plans.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Twenty-four coloured pencils with soft, blendable cores.]]></excerpt:encoded>
+<wp:post_id>3011</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:59]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:59]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:59]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:59]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[coloured-pencil-set]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="craft"><![CDATA[Craft]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-PENCILS]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[24.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[24.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[60]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pocket Notebook</title>
+<link>http://127.0.0.1:8080/product/pocket-notebook/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3013</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A pocket notebook with a soft pink cover and 96 pages of dotted paper.</p>
+<p>Lies flat when open. Two pens shown for scale, not included.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[A pocket notebook with a soft pink cover and dotted pages.]]></excerpt:encoded>
+<wp:post_id>3013</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:50]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:50]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:50]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:50]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[pocket-notebook]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="writing"><![CDATA[Writing]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-POCKETBOOK]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[14.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[11.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[11.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[62]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pen and Paper Case</title>
+<link>http://127.0.0.1:8080/product/pen-and-paper-case/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3012</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A zip case with pockets for pens, cards and a few sheets of coloured paper.</p>
+<p>Everything for writing on the go, in one place.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[A zip case with pockets for pens, cards and paper.]]></excerpt:encoded>
+<wp:post_id>3012</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:40]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:40]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:40]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:40]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[pen-and-paper-case]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="writing"><![CDATA[Writing]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-PENCASE]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[38.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[38.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[61]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Craft Scissors</title>
+<link>http://127.0.0.1:8080/product/craft-scissors/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3014</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Sharp, light craft scissors with comfortable yellow and orange handles.</p>
+<p>For paper, card, thread and ribbon.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Sharp, light craft scissors with comfortable handles.]]></excerpt:encoded>
+<wp:post_id>3014</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:30]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:30]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:30]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:30]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[craft-scissors]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="craft"><![CDATA[Craft]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-SCISSORS]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[18.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[18.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[63]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Pencil Cup</title>
+<link>http://127.0.0.1:8080/product/pencil-cup/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3015</guid>
+<description></description>
+<content:encoded><![CDATA[<p>A black steel mesh cup that keeps pencils and pens upright on the desk.</p>
+<p>9 cm across, 10 cm high. Pencils not included.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[A black steel mesh cup for pencils and pens.]]></excerpt:encoded>
+<wp:post_id>3015</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:20]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:20]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:20]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:20]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[pencil-cup]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="writing"><![CDATA[Writing]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-PENCILCUP]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[16.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[16.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[64]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Greeting Card Set</title>
+<link>http://127.0.0.1:8080/product/greeting-card-set/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3016</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Six folded cards on heavy cream stock, with matching envelopes.</p>
+<p>Blank inside, for birthdays, thanks and everything in between.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Six folded cards on heavy cream stock, with envelopes.]]></excerpt:encoded>
+<wp:post_id>3016</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:10]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:10]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:10]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:10]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[greeting-card-set]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="writing"><![CDATA[Writing]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-CARDS]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[9.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[9.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[65]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Letter Paper</title>
+<link>http://127.0.0.1:8080/product/letter-paper/</link>
+<pubDate>Sat, 19 Dec 2026 08:31:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3017</guid>
+<description></description>
+<content:encoded><![CDATA[<p>Fifty sheets of smooth, bright white A4 letter paper, 100 gsm.</p>
+<p>Takes fountain pen ink without bleeding through.</p>]]></content:encoded>
+<excerpt:encoded><![CDATA[Fifty sheets of smooth white A4 letter paper.]]></excerpt:encoded>
+<wp:post_id>3017</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:31:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:31:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:31:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:31:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[letter-paper]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[product]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+<category domain="product_cat" nicename="writing"><![CDATA[Writing]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[total_sales]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[SAMPLE-LETTERPAPER]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[15.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[15.00]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[outofstock]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[66]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Home</title>
+<link>http://127.0.0.1:8080/</link>
+<pubDate>Sat, 19 Dec 2026 08:32:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=3001</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:image {"id":58,"sizeSlug":"full","linkDestination":"none","align":"full","className":"brisk-lead-image"} -->
+<figure class="wp-block-image alignfull size-full brisk-lead-image"><img src="/rp-content/uploads/2026/12/photo-1774878488110-a1da46f5dc5b.webp" alt="Colourful pens and art supplies displayed on shop shelves" class="wp-image-58"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"align":"wide","className":"brisk-intro brisk-intro-center"} -->
+<div class="wp-block-group alignwide brisk-intro brisk-intro-center"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">Paper and craft</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Paper, pencils and small tools for making things</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Notebooks, cards and craft supplies for the desk and the kitchen table. This shop is a demo of the Brisk theme.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-split"} -->
+<div class="wp-block-group alignwide brisk-split"><!-- wp:media-text {"mediaId":59,"mediaLink":"","mediaType":"image","verticalAlignment":"center"} -->
+<div class="wp-block-media-text is-stacked-on-mobile is-vertically-aligned-center"><figure class="wp-block-media-text__media"><img src="/rp-content/uploads/2026/12/photo-1774878520736-6cacbcce1b7b.webp" alt="Rows of colourful pens and pencils neatly arranged on display" class="wp-image-59 size-full"/></figure><div class="wp-block-media-text__content"><!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A story first, then the products</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>This demo uses the Story-led home design with the Editorial look and an ink-blue accent. The shop lists one product per row, and product pages put a wide gallery on top.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/about/">Read more</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:media-text --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-featured"} -->
+<div class="wp-block-group alignwide brisk-featured"><!-- wp:group {"className":"brisk-section-head","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<div class="wp-block-group brisk-section-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">From the shop</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="/shop/">Shop all</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":60,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1568871391149-449702439177.webp" alt="A set of coloured pencils in many shades" class="wp-image-60"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/coloured-pencil-set/">Coloured Pencil Set</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Twenty-four soft colours</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":62,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1512279093314-5926a353720c.webp" alt="Ballpoint pens on a pink notebook" class="wp-image-62"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/pocket-notebook/">Pocket Notebook</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dotted pages, lies flat</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":61,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1456735190827-d1262f71b8a3.webp" alt="Pens and coloured papers in an organiser case" class="wp-image-61"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/pen-and-paper-case/">Pen and Paper Case</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pens, cards and paper in one</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":63,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="/rp-content/uploads/2026/12/photo-1600926565634-ff972dfb33a3.webp" alt="Yellow and orange scissors on a wooden box" class="wp-image-63"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="/product/craft-scissors/">Craft Scissors</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>For paper, card and ribbon</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"brisk-newsletter"} -->
+<div class="wp-block-group alignwide brisk-newsletter"><!-- wp:heading -->
+<h2 class="wp-block-heading">New paper, first</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Say what subscribers get and how often you write. Link the button to your sign-up page or newsletter service.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/about/">About this shop</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>3001</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:32:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:32:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[home]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/about/</link>
+<pubDate>Sat, 19 Dec 2026 08:32:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?page_id=3006</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"brisk-eyebrow"} -->
+<p class="brisk-eyebrow">About this shop</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is a demo shop for Brisk, a RustPress theme for stores that run RP Shop. It shows a stationery shop with the Editorial look, an ink-blue accent, the Editorial list shop layout and the Stacked product page.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The products are samples. The photos come from Unsplash and are credited in the theme's PHOTO-CREDITS.md file.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Make it yours</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Replace this text with your own story in the block editor.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Add your products and photos in Shop › Products.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pick the look, colours and layouts in Appearance › Theme Options. Clear the accent colour to go back to the look's own olive.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:image {"id":59,"sizeSlug":"large","linkDestination":"none","align":"wide"} -->
+<figure class="wp-block-image alignwide size-large"><img src="/rp-content/uploads/2026/12/photo-1774878520736-6cacbcce1b7b.webp" alt="Rows of colourful pens and pencils neatly arranged on display" class="wp-image-59"/></figure>
+<!-- /wp:image -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>3006</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:32:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:32:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:32:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Shop</title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=3021</link>
+<pubDate>Sat, 19 Dec 2026 08:33:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3021</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>3021</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:33:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:33:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[shop-menu-item]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[3021]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/shop/]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>About</title>
+<link>http://127.0.0.1:8080/?post_type=nav_menu_item&amp;p=3022</link>
+<pubDate>Sat, 19 Dec 2026 08:33:00 +0000</pubDate>
+<dc:creator><![CDATA[]]></dc:creator>
+<guid isPermaLink="false">http://127.0.0.1:8080/?p=3022</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>3022</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 08:33:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-19 08:33:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-19 08:33:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about-menu-item]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="main-navigation"><![CDATA[Main navigation]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[3006]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:0:{}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

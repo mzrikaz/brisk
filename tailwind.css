@@ -3,6 +3,7 @@
 @import "./assets/css/blocks.css";
 @import "./assets/css/patterns.css";
 @import "./assets/css/shop.css";
+@import "./assets/css/layouts.css";
 @source "./parts";
 @source "./templates";
 
@@ -61,9 +62,9 @@
     --b-dur: 200ms;
     --b-header-h: 4rem;
     --b-frame: 96rem;
-    /* Light set: warm paper and ink. Contrast on --b-bg: text 15:1, muted 6.3:1, accent 8.7:1, field border 3.5:1. */
+    /* Light set: warm paper and ink. Contrast on --b-bg: text 15:1, muted 6.3:1, accent 8.7:1; field border 3.2:1 even on sunken panels. */
     --b-bg-l: #f5f1ea; --b-surface-l: #fbf9f5; --b-sunken-l: #ebe5da;
-    --b-text-l: #1e1c19; --b-muted-l: #5f594f; --b-line-l: #dcd4c6; --b-field-l: #8c8476;
+    --b-text-l: #1e1c19; --b-muted-l: #5f594f; --b-line-l: #dcd4c6; --b-field-l: #857d70;
     /* Dark set: lighter surfaces step by step, lower saturation. */
     --b-bg-d: #171613; --b-surface-d: #1f1d1a; --b-sunken-d: #282622;
     --b-text-d: #efe9df; --b-muted-d: #aaa295; --b-line-d: #38352f; --b-field-d: #7d766a;
@@ -71,7 +72,10 @@
     color-scheme: light;
     --b-bg: var(--b-bg-l); --b-surface: var(--b-surface-l); --b-sunken: var(--b-sunken-l);
     --b-text: var(--b-text-l); --b-muted: var(--b-muted-l); --b-line: var(--b-line-l); --b-field: var(--b-field-l);
-    --b-accent: var(--opt-accent, #3f4a2b);
+    /* Accent: the look's (--b-look-accent, per look below); :root.brisk-own-accent (set only when the owner chose
+       one, parts/base.html) swaps in theirs. Not var(--opt-accent, …): a cleared option may print an empty value. */
+    --b-look-accent: #3f4a2b; --b-look-accent-d: #b8c596;
+    --b-accent: var(--b-look-accent);
     --b-accent-ink: #ffffff;
     --b-success: #276237; --b-warning: #845400; --b-danger: #a1222d;
     --b-accent-hover: color-mix(in oklab, var(--b-accent) 82%, #000);
@@ -82,7 +86,7 @@
     color-scheme: dark;
     --b-bg: var(--b-bg-d); --b-surface: var(--b-surface-d); --b-sunken: var(--b-sunken-d);
     --b-text: var(--b-text-d); --b-muted: var(--b-muted-d); --b-line: var(--b-line-d); --b-field: var(--b-field-d);
-    --b-accent: var(--opt-accent_dark, #b8c596);
+    --b-accent: var(--b-look-accent-d);
     --b-accent-ink: #171a10;
     --b-success: #8fd0a0; --b-warning: #e5c06b; --b-danger: #f2a0a6;
     --b-accent-hover: color-mix(in oklab, var(--b-accent) 85%, #fff);
@@ -92,12 +96,33 @@
       color-scheme: dark;
       --b-bg: var(--b-bg-d); --b-surface: var(--b-surface-d); --b-sunken: var(--b-sunken-d);
       --b-text: var(--b-text-d); --b-muted: var(--b-muted-d); --b-line: var(--b-line-d); --b-field: var(--b-field-d);
-      --b-accent: var(--opt-accent_dark, #b8c596);
+      --b-accent: var(--b-look-accent-d);
       --b-accent-ink: #171a10;
       --b-success: #8fd0a0; --b-warning: #e5c06b; --b-danger: #f2a0a6;
       --b-accent-hover: color-mix(in oklab, var(--b-accent) 85%, #fff);
     }
   }
+  /* Looks (Theme Options > Brand > Look): colour sets. Editorial is the :root default above.
+     Modern: white, near-black, red-orange accent. White on accent 5.2:1, muted 6.8:1, field 3.5:1. */
+  :root.brisk-look-modern {
+    --b-bg-l: #ffffff; --b-surface-l: #ffffff; --b-sunken-l: #f3f3f1;
+    --b-text-l: #111111; --b-muted-l: #5b5b5b; --b-line-l: #e4e4e2; --b-field-l: #8a8a88;
+    --b-bg-d: #111111; --b-surface-d: #1a1a1a; --b-sunken-d: #232323;
+    --b-text-d: #f2f2f2; --b-muted-d: #a8a8a8; --b-line-d: #333333; --b-field-d: #777777;
+    --b-look-accent: #c2410c; --b-look-accent-d: #fb923c;
+  }
+  /* Natural: soft sand, warm brown ink, sage green accent. White on accent 6.3:1, accent on bg 5.3:1, muted 5.6:1,
+     field border 3.3:1 on sunken. Dark mode uses the Editorial dark set (warm brown-black), on purpose. */
+  :root.brisk-look-natural {
+    --b-bg-l: #f1eadf; --b-surface-l: #f9f5ee; --b-sunken-l: #e6dccc;
+    --b-text-l: #2b2520; --b-muted-l: #655a4f; --b-line-l: #d9ccb9; --b-field-l: #85745f;
+    --b-look-accent: #4a6741; --b-look-accent-d: #a9c79c;
+  }
+  /* The owner's own accent (only when set). Specificity (0,3,0) beats the scheme rules (0,2,0). */
+  :root.brisk-own-accent[data-scheme="light"] { --b-accent: var(--opt-accent); }
+  :root.brisk-own-accent-dark[data-scheme="dark"] { --b-accent: var(--opt-accent_dark); }
+  @media (prefers-color-scheme: light) { :root.brisk-own-accent[data-scheme="auto"] { --b-accent: var(--opt-accent); } }
+  @media (prefers-color-scheme: dark) { :root.brisk-own-accent-dark[data-scheme="auto"] { --b-accent: var(--opt-accent_dark); } }
   /* Font pairings (Theme Options > Brand > Fonts). Default: Fraunces headings, Figtree text. Body is Figtree except "system". */
   :root.brisk-font-figtree { --b-font-head: var(--b-font-body); }
   :root.brisk-font-bricolage { --b-font-head: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif; }

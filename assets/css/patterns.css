@@ -22,6 +22,20 @@
   .brisk-hero .wp-block-buttons { margin-top: 2rem !important; }
   .brisk-hero > .wp-block-columns > .wp-block-column > * + * { margin-top: 1.25rem; }
 
+  /* Intro band: headline, a line of text and buttons, no image. .brisk-intro-center centres it. */
+  .brisk-intro { padding-block: clamp(3rem, 8vw, 6rem) clamp(1rem, 3vw, 2rem); }
+  .brisk-intro > * { margin-block: 0; }
+  .brisk-intro > * + * { margin-top: 1.25rem; }
+  .brisk-intro h1, .brisk-intro h2 { max-width: 20ch; font-size: var(--text-display); line-height: 1.04; letter-spacing: -0.02em; }
+  .brisk-intro p:not(.brisk-eyebrow) { max-width: 46ch; font-size: var(--text-xl); color: var(--color-muted); }
+  .brisk-intro .wp-block-buttons { margin-top: 2rem; }
+  .brisk-intro-center { text-align: center; }
+  .brisk-intro-center h1, .brisk-intro-center h2, .brisk-intro-center p:not(.brisk-eyebrow) { margin-inline: auto; }
+  .brisk-intro-center .wp-block-buttons { justify-content: center; }
+  /* Full-width lead image (Story-led home). */
+  .brisk-lead-image { margin: 0; }
+  .brisk-lead-image img { width: 100%; max-height: 78vh; object-fit: cover; object-position: 60% center; border-radius: 0; }
+
   /* Section heading row: serif heading left, quiet link right, hairline below. */
   .brisk-section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; margin-bottom: 2rem !important; padding-bottom: 1rem; border-bottom: 1px solid var(--color-line); }
   .brisk-section-head h2 { margin: 0; font-size: var(--text-3xl); }

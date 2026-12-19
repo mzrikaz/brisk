@@ -20,6 +20,11 @@ Third-party parts and their licences
   Copyright (c) Lucide Contributors 2022; parts Copyright (c) 2013-2022 Cole Bemis (Feather, MIT).
 - Fonts in assets/fonts/ (Figtree, Fraunces, Bricolage Grotesque): SIL Open Font License 1.1,
   copyright their authors; self-hosted from Google Fonts.
+- Demo photos in demos/home-living/, demos/sound-studio/ and demos/paper-craft/ (media folders):
+  from Unsplash, under the Unsplash License (https://unsplash.com/license), not the GPL.
+  Free to use and to change, including commercially; they may not be sold as they are or
+  compiled into a similar or competing photo service. Photographers are credited in
+  PHOTO-CREDITS.md. The drawings in demos/boutique/ and assets/img/ are part of Brisk (GPL).
 
 ---
 

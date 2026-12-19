@@ -1,30 +1,42 @@
 {%- set scheme = options.color_scheme if options.color_scheme in ["light", "dark", "auto"] else "light" -%}
-{%- set font = options.font_pair if options.font_pair in ["figtree", "fraunces", "bricolage", "system"] else "fraunces" -%}
-{%- set radius = options.radius if options.radius in ["sharp", "soft", "round"] else "soft" -%}
+{#- Look sets colours (CSS, brisk-look-*), and the default fonts and corners unless the owner picks their own. -#}
+{%- set look = options.look if options.look in ["editorial", "modern", "natural"] else "editorial" -%}
+{%- set look_font = {"editorial": "fraunces", "modern": "bricolage", "natural": "figtree"}[look] -%}
+{%- set look_radius = {"editorial": "soft", "modern": "sharp", "natural": "round"}[look] -%}
+{%- set font = options.font_pair if options.font_pair in ["figtree", "fraunces", "bricolage", "system"] else look_font -%}
+{%- set radius = options.radius if options.radius in ["sharp", "soft", "round"] else look_radius -%}
+{%- set shop_layout = options.shop_layout if options.shop_layout in ["grid", "list", "compact"] else "grid" -%}
+{%- set product_layout = options.product_layout if options.product_layout in ["split", "stacked", "gallery"] else "split" -%}
+{%- set header_style = options.header_style if options.header_style in ["centred", "left", "minimal"] else "centred" -%}
 {%- set turbo_on = options.turbo is not defined or options.turbo -%}
 {%- set sticky = options.sticky_header is not defined or options.sticky_header -%}
 {%- set cols = options.grid_columns if options.grid_columns in ["3", "4", "5"] else "" -%}
-{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else "") -%}
+{#- Shop pages: the theme option when set, else RP Shop's own pages (shop_urls, RP Shop 0.24.9+, on every page). -#}
+{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else (shop_urls.cart if shop_urls and shop_urls.cart else "")) -%}
 {#- Checkout (and its order-pay / order-received views) is distraction free: own slim header and footer, no drawer. -#}
 {%- set focus_mode = shop_page == "checkout" -%}
-{%- set drawer_on = cart_url and (options.cart_drawer is not defined or options.cart_drawer) and shop_page not in ["cart", "checkout"] -%}
+{#- The page chosen as Cart page in Theme Options is a cart view too, even when it isn't RP Shop's own (singular.html). -#}
+{%- set cart_view = shop_page == "cart" or (not shop_page and post and post.type == "page" and options.cart_page and options.cart_page.id and options.cart_page.id == post.id) -%}
+{%- set drawer_on = cart_url and (options.cart_drawer is not defined or options.cart_drawer) and not cart_view and shop_page != "checkout" -%}
 {%- set free_amount = options.free_shipping_amount|float if options.free_shipping_bar and options.free_shipping_amount else 0 -%}
 {#- Pages whose plugin scripts expect a full load (checkout, account, product options) leave Turbo. -#}
 {%- set full_load = shop_page in ["checkout", "account"] or (post and post.type == "product" and post.data and post.data.variable) -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang }}" dir="{{ site.dir }}" class="brisk brisk-font-{{ font }} brisk-radius-{{ radius }}{% if sticky %} brisk-sticky{% endif %}{% if cols %} brisk-cols-{{ cols }}{% endif %}" data-scheme="{{ scheme }}">
+<html lang="{{ site.lang }}" dir="{{ site.dir }}" class="brisk brisk-look-{{ look }}{% if options.accent %} brisk-own-accent{% endif %}{% if options.accent_dark %} brisk-own-accent-dark{% endif %} brisk-font-{{ font }} brisk-radius-{{ radius }} brisk-shop-{{ shop_layout }} brisk-product-{{ product_layout }} brisk-header-{{ header_style }}{% if sticky %} brisk-sticky{% endif %}{% if cols %} brisk-cols-{{ cols }}{% endif %}" data-scheme="{{ scheme }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page_title }}</title>
 <script src="{{ theme_url }}assets/js/brisk-early.js"></script>
 {% if font != "system" %}<link rel="preload" href="{{ theme_url }}assets/fonts/figtree-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>{% endif %}
-{% if font == "fraunces" %}<link rel="preload" href="{{ theme_url }}assets/fonts/fraunces-normal-500-600-latin.woff2" as="font" type="font/woff2" crossorigin>{% endif %}
+{% if font == "fraunces" %}<link rel="preload" href="{{ theme_url }}assets/fonts/fraunces-normal-500-600-latin.woff2" as="font" type="font/woff2" crossorigin>{% elif font == "bricolage" %}<link rel="preload" href="{{ theme_url }}assets/fonts/bricolage-grotesque-normal-600-700-latin.woff2" as="font" type="font/woff2" crossorigin>{% endif %}
 <link rel="stylesheet" href="{{ theme_css }}" data-turbo-track="reload">
 {% if turbo_on %}
 {% if full_load %}<meta name="turbo-visit-control" content="reload">{% endif %}
-{% if shop_page %}<meta name="turbo-cache-control" content="no-cache">{% endif %}
+{% if shop_page or cart_view %}<meta name="turbo-cache-control" content="no-cache">{% endif %}
 <meta name="turbo-prefetch" content="true">
+{#- Turbo wraps page changes in a view transition (header stays put, card photo morphs into the product photo). -#}
+<meta name="view-transition" content="same-origin">
 <script type="module" src="{{ theme_url }}assets/js/turbo-8.0.23.js" data-turbo-track="reload"></script>
 {% endif %}
 <script type="module" src="{{ theme_url }}assets/js/brisk.js" data-turbo-track="reload"></script>

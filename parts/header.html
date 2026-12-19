@@ -1,17 +1,31 @@
 {% import "parts/icons.html" as icons %}
 {% import "parts/links.html" as links %}
-{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else "") -%}
+{%- set cart_url = options.cart_page.url if options.cart_page and options.cart_page.url else (shop.cart_url if shop and shop.cart_url else (shop_urls.cart if shop_urls and shop_urls.cart else "")) -%}
+{#- Theme options first, else RP Shop's own pages (shop_urls), so the header works after a demo import too. -#}
+{%- set account_url = options.account_page.url if options.account_page and options.account_page.url else (shop_urls.account if shop_urls and shop_urls.account else "") -%}
+{%- set shop_url = options.shop_page.url if options.shop_page and options.shop_page.url else (shop_urls.shop if shop_urls and shop_urls.shop else "") -%}
 {%- set search_on = options.header_search is not defined or options.header_search -%}
-{%- set account_on = (options.header_account is not defined or options.header_account) and options.account_page and options.account_page.url -%}
+{%- set account_on = (options.header_account is not defined or options.header_account) and account_url -%}
 {#- Search goes to the Shop page's product search when one is set, else the site search. -#}
-{%- set search_action = options.shop_page.url if options.shop_page and options.shop_page.url else site.home -%}
-{%- set search_name = "q" if options.shop_page and options.shop_page.url else "s" -%}
-{#- Editorial header: menu left, logo centred, tools right (one grid row; phones: menu button left). -#}
+{%- set search_action = shop_url or site.home -%}
+{%- set search_name = "q" if shop_url else "s" -%}
+{#- header_style: centred = menu, logo, tools (phones: menu button left). left / minimal = logo first in the markup
+    too, so the tab order matches what people see; minimal keeps the menu behind its button at every width (layouts.css). -#}
+{%- set header_style = options.header_style if options.header_style in ["centred", "left", "minimal"] else "centred" -%}
+{%- set logo_html -%}
+    <a href="{{ site.home }}" rel="home" class="brisk-logo"{% if is.front_page %} aria-current="page"{% endif %}>
+      {%- if site.logo -%}
+      <img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ site.logo.width }}" height="{{ site.logo.height }}"{% if options.logo_dark %} class="brisk-logo-light"{% endif %}>
+      {%- if options.logo_dark %}<img src="{{ options.logo_dark.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ options.logo_dark.width }}" height="{{ options.logo_dark.height }}" class="brisk-logo-dark">{% endif -%}
+      {%- else -%}{{ site.name }}{%- endif -%}
+    </a>
+{%- endset -%}
 <header class="brisk-header" id="brisk-header">
   <div class="brisk-wrap brisk-header-row">
+    {% if header_style != "centred" %}{{ logo_html }}{% endif %}
     <div class="brisk-header-start">
       {% if nav %}
-      <button type="button" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-nav-toggle" data-brisk-menu aria-controls="brisk-nav" aria-expanded="false" aria-label="{{ __("Menu") }}">{{ icons.icon("menu", 22, "brisk-icon-open") }}<span class="brisk-icon-close" hidden>{{ icons.icon("x", 22) }}</span></button>
+      <button type="button" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-nav-toggle" data-brisk-menu aria-controls="brisk-nav" aria-expanded="false" aria-label="{{ __("Menu") }}">{{ icons.icon("menu", 22, "brisk-icon-open") }}<span class="brisk-icon-close" hidden>{{ icons.icon("x", 22) }}</span><span class="brisk-nav-label" aria-hidden="true">{{ __("Menu") }}</span></button>
       <nav id="brisk-nav" class="brisk-nav" aria-label="{{ __("Primary") }}">
         <ul>
           {% for item in nav %}
@@ -25,19 +39,14 @@
       </nav>
       {% endif %}
     </div>
-    <a href="{{ site.home }}" rel="home" class="brisk-logo"{% if is.front_page %} aria-current="page"{% endif %}>
-      {%- if site.logo -%}
-      <img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ site.logo.width }}" height="{{ site.logo.height }}"{% if options.logo_dark %} class="brisk-logo-light"{% endif %}>
-      {%- if options.logo_dark %}<img src="{{ options.logo_dark.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ options.logo_dark.width }}" height="{{ options.logo_dark.height }}" class="brisk-logo-dark">{% endif -%}
-      {%- else -%}{{ site.name }}{%- endif -%}
-    </a>
+    {% if header_style == "centred" %}{{ logo_html }}{% endif %}
     <div class="brisk-tools">
       {{ links.a(options.header_cta, "brisk-textlink brisk-cta") }}
       {% if search_on %}
       <a href="{{ search_action }}{% if search_name == "s" %}?s={% endif %}" class="brisk-btn brisk-btn-ghost brisk-btn-icon" data-brisk-search-open aria-label="{{ __("Search") }}">{{ icons.icon("search", 20) }}</a>
       {% endif %}
       {% if account_on %}
-      <a href="{{ options.account_page.url }}" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-account-link" data-turbo="false" aria-label="{{ __("Account") }}">{{ icons.icon("user", 20) }}</a>
+      <a href="{{ account_url }}" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-account-link" data-turbo="false" aria-label="{{ __("Account") }}">{{ icons.icon("user", 20) }}</a>
       {% endif %}
       {% if cart_url %}
       <a href="{{ cart_url }}" class="brisk-btn brisk-btn-ghost brisk-btn-icon brisk-cart-btn" data-brisk-cart-open>{{ icons.icon("bag", 20) }}<span class="brisk-sr" data-brisk-count-label>{{ __("Cart") }}</span><span class="brisk-count" data-brisk-count aria-hidden="true" hidden></span><span class="rps-cart-count" hidden></span></a>

@@ -13,8 +13,11 @@
 {# Front page: the page's blocks are the design (hero, tiles, products...). No visible title. #}
 {% if "<h1" not in post.content %}<h1 class="brisk-sr">{{ post.title|safe if post.title else site.name }}</h1>{% endif %}
 <div class="entry-content brisk-content brisk-landing">{{ post.content|safe }}</div>
-{% elif shop_page %}
-{# RP Shop pages (cart, checkout, account): wide column for the plugin's layout. #}
+{% elif shop_page or (post.type == "page" and options.cart_page and options.cart_page.id and options.cart_page.id == post.id) %}
+{# RP Shop pages (cart, checkout, account): wide column for the plugin's layout. The page chosen as Cart page in
+   Theme Options counts as the cart too: the drawer loads it, so it must carry the brisk-cart frame even when it is
+   not RP Shop's own cart page (a demo import can point the option at a copy). #}
+{%- set shop_page = shop_page or "cart" -%}
 <div class="brisk-wrap brisk-page-{{ shop_page }}">
   <header class="brisk-page-head"><h1>{{ post.title|safe }}</h1></header>
   {# Cart page: its content is the cart drawer's source. The frame lives here, in template HTML, because content
