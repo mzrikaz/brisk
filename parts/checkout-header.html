@@ -1,11 +1,13 @@
 {% import "parts/icons.html" as icons %}
 {#- Distraction-free checkout header: back to cart, logo, secure label. No menu, search, account or announcement. -#}
-{#- RP Shop sets shop_cart_url to "" in Buy now mode on purpose (no cart there): then no back link. -#}
-{%- set back_url = shop_cart_url or "" -%}
+{#- RP Shop 0.31.0+: shop_back_url is the cart, or the product after a buy-now link (that never fills the cart); empty:
+    no back link. Older RP Shop: shop_cart_url only ("" in Buy now mode). -#}
+{%- set back_url = shop_back_url or shop_cart_url or "" -%}
+{%- set back_is_product = shop_back_url and shop_back_url != shop_cart_url -%}
 <header class="brisk-focus-header">
   <div class="brisk-wrap brisk-focus-row">
     <div class="brisk-focus-back">
-      {% if back_url %}<a href="{{ back_url }}" class="brisk-textlink" data-turbo="false">{{ icons.icon("arrow-left", 18, "brisk-flip") }}<span>{{ __("Back to cart") }}</span></a>{% endif %}
+      {% if back_url %}<a href="{{ back_url }}" class="brisk-textlink" data-turbo="false">{{ icons.icon("arrow-left", 18, "brisk-flip") }}<span>{% if back_is_product %}{{ __("Back to product") }}{% else %}{{ __("Back to cart") }}{% endif %}</span></a>{% endif %}
     </div>
     <a href="{{ site.home }}" rel="home" class="brisk-logo brisk-focus-logo">
       {%- if site.logo -%}<img src="{{ site.logo.url }}" alt="{{ site.logo.alt or site.name }}" width="{{ site.logo.width }}" height="{{ site.logo.height }}">{%- else -%}{{ site.name }}{%- endif -%}

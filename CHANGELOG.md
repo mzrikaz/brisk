@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.1
+- Checkout reached from a "Buy now" button shows "Back to product" instead of a "Back to cart" link that opened an empty cart (with RP Shop 0.31.0).
+
 ## 2.5.0
 Everything since 2.2.0 in one directory release (details in the entries below):
 - Header styles (Centred, Logo left, Minimal) and footer styles (Full, Compact, Minimal).
